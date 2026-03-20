@@ -84,6 +84,12 @@ BRONZE LAYER            SILVER LAYER
 - Git
 - ~20GB de espaço em disco
 
+**IMPORTANTE**
+- Cria um diretório jars/ e colocar os seguintes jars para build docker:
+    - aws-java-sdk-bundle-1.12.262.jar
+    - hadoop-aws-3.3.4.jar
+    - postgresql-42.7.5.jar
+
 ### 2. **Clone do Repositório**
 
 ```bash

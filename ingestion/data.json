@@ -2207,6 +2207,30 @@
       "email": "qcastro@example.org",
       "endereco": "Rua Luna Sá, 28, Vila Maria, 51803-390 Viana do Amparo / PA",
       "data_cadastro": "2025-09-22"
+    },
+    {
+      "id_cliente": "1640f801-2b91-4757-a29d-02531d5f5a43",
+      "nome": "Juan Montenegro",
+      "cpf": "489.523.017-14",
+      "email": "benjamin68@example.com",
+      "endereco": "Vereda de Montenegro, 80, Vila São Gabriel, 31116238 Vieira do Sul / MS",
+      "data_cadastro": "2025-02-11"
+    },
+    {
+      "id_cliente": "6efb102c-ba3c-44f4-89b2-12dcb89d9496",
+      "nome": "Sabrina Araújo",
+      "cpf": "678.325.409-74",
+      "email": "enzo-gabriel16@example.org",
+      "endereco": "Setor Cirino, Vila São Gabriel, 05280822 Nunes / PA",
+      "data_cadastro": "2025-03-27"
+    },
+    {
+      "id_cliente": "92b87d1c-38ec-4576-bae7-4f6420fa6268",
+      "nome": "Sra. Maria Luísa Borges",
+      "cpf": "058.934.716-01",
+      "email": "apastor@example.net",
+      "endereco": "Lagoa Igor Rios, 882, Vila Nova Gameleira 2ª Seção, 39806-766 Silveira / MT",
+      "data_cadastro": "2025-12-21"
     }
   ],
   "vendedores": [
