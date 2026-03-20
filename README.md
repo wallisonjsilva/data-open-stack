@@ -1,4 +1,4 @@
-# OpenDataStack – Lakehouse edallion com Apache Iceberg
+# OpenDataStack – Lakehouse Medallion com Apache Iceberg
 
 Um projeto de **portfólio em Data Engineering** que implementa uma arquitetura moderna de **Data Lakehouse** usando a **Medalha Pattern (Bronze → Silver → Gold)** com **Apache Iceberg** como formato de armazenamento de tabelas.
 
@@ -11,6 +11,8 @@ Demonstrar a construção de um pipeline de dados **end-to-end** que:
 - Aplica transformações em camadas curadas (Silver)
 - Gera agregações analíticas (Gold)
 - Expõe insights via dashboard interativo em **Streamlit**
+- Observação importante esse código é rascunho e essa versão foi gerada em algumas horas, sempre vale lembrar que secrets, password devem ser geridas localmente por variáveis de ambiente
+e em ambiente cloud e algum gerenciador de secrets criptografado.
 
 ---
 
