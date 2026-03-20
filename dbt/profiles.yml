@@ -1,0 +1,14 @@
+opendatastack:
+  target: dev
+  outputs:
+    dev:
+      type: trino
+      method: none
+      user: trino
+      host: trino
+      port: 8080
+      database: iceberg
+      schema: gold
+      threads: 4
+      session_properties:
+        query_max_run_time: 10m

@@ -1,0 +1,23 @@
+name: opendatastack-flows
+
+deployments:
+  - name: ingest-cadastros-bronze
+    entrypoint: flow_ingest_cadastros_bronze.py:pipeline_cadastros_bronze
+    work_pool:
+      name: default-pool
+    schedule:
+      interval: 60  # a cada 1 minuto
+
+  # streaming-vendas-iceberg desativado — já é chamado como etapa 1
+  # do pipeline-vendas-completo. Mantido sem schedule para execução manual.
+  - name: ingest-streaming-vendas-iceberg
+    entrypoint: flow_ingest_vendas_streaming.py:pipeline_vendas_iceberg
+    work_pool:
+      name: default-pool
+
+  - name: pipeline-vendas-completo
+    entrypoint: flow_pipeline_vendas_completo.py:pipeline_vendas_completo
+    work_pool:
+      name: default-pool
+    schedule:
+      interval: 320  # a cada 5 minutos

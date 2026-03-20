@@ -1,0 +1,323 @@
+name: opendatastack
+
+networks:
+  data_net:
+    driver: bridge
+
+volumes:
+  minio_data:
+  redpanda_data:
+  postgres_data:
+  #postgres_metastore_data:
+  #postgres_prefect_data:
+
+services:
+  minio:
+    image: minio/minio:RELEASE.2025-09-07T16-13-09Z
+    container_name: minio
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - minio_data:/data
+    networks:
+      - data_net
+
+  # This job will create the "datalake" bucket on Minio
+  mc-job:
+    image: minio/mc:RELEASE.2025-08-13T08-35-41Z
+    container_name: mc-job
+    entrypoint: >
+      /bin/sh -c "
+      echo 'Aguardando rede do MinIO...';
+      sleep 5;
+      until /usr/bin/mc alias set local http://minio:9000 minioadmin minioadmin; do 
+        echo 'Tentando conectar ao MinIO...';
+        sleep 5; 
+      done; 
+      /usr/bin/mc mb local/raw || true;
+      /usr/bin/mc mb local/warehouse || true;  #     echo 'Buckets criados com sucesso!';
+      exit 0;
+      "
+    depends_on:
+      - minio
+    networks:
+      - data_net
+
+  redpanda:
+    image: docker.redpanda.com/redpandadata/redpanda:v25.1.2
+    container_name: redpanda
+    command:
+      - redpanda
+      - start
+      - --overprovisioned
+      - --smp
+      - "1"
+      - --memory
+      - "1G"
+      - --reserve-memory
+      - "0M"
+      - --node-id
+      - "0"
+      - --check=false
+      - --kafka-addr
+      - PLAINTEXT://0.0.0.0:9092
+      - --advertise-kafka-addr
+      - PLAINTEXT://redpanda:9092
+      - --pandaproxy-addr
+      - 0.0.0.0:8082
+      - --advertise-pandaproxy-addr
+      - redpanda:8082
+      - --rpc-addr
+      - 0.0.0.0:33145
+      - --advertise-rpc-addr
+      - redpanda:33145
+    ports:
+      - "9092:9092"
+      - "9644:9644"
+      - "8082:8082"
+    volumes:
+      - redpanda_data:/var/lib/redpanda/data
+    networks:
+      - data_net
+
+  redpanda-console:
+    image: docker.redpanda.com/redpandadata/console:v2.8.7
+    container_name: redpanda-console
+    depends_on:
+      - redpanda
+    environment:
+      KAFKA_BROKERS: redpanda:9092
+      REDPANDA_ADMINAPI_ENABLED: "true"
+      REDPANDA_ADMINAPI_URLS: http://redpanda:9644
+    ports:
+      - "8080:8080"
+    networks:
+      - data_net
+
+  postgres:
+    image: postgres:13
+    container_name: postgres
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: password
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U admin -d postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./scripts/init-db.sql:/docker-entrypoint-initdb.d/init.sql
+    ports:
+      - "5432:5432"
+    networks:
+      - data_net
+
+  # postgres-prefect:
+  #   image: postgres:16
+  #   container_name: postgres-prefect
+  #   environment:
+  #     POSTGRES_USER: prefect
+  #     POSTGRES_PASSWORD: prefect
+  #     POSTGRES_DB: prefect
+  #   healthcheck:
+  #     test: ["CMD-SHELL", "pg_isready -U prefect -d prefect"]
+  #     interval: 5s
+  #     timeout: 5s
+  #     retries: 10
+  #   volumes:
+  #     - postgres_prefect_data:/var/lib/postgresql/data
+  #     - ./scripts/prefect/inti-db.sql:/docker-entrypoint-initdb.d/init.sql
+  #   ports:
+  #     - "5432:5432"
+  #   networks:
+  #     - data_net
+
+  hive-metastore:
+    image: apache/hive:4.0.0
+    container_name: hive-metastore
+    depends_on:
+      minio:
+        condition: service_started
+      postgres:
+        condition: service_healthy
+    environment:
+      SERVICE_NAME: metastore
+      DB_DRIVER: postgres
+      SERVICE_OPTS: >
+        -Djavax.jdo.option.ConnectionDriverName=org.postgresql.Driver
+        -Djavax.jdo.option.ConnectionURL=jdbc:postgresql://postgres:5432/metastore
+        -Djavax.jdo.option.ConnectionUserName=hive
+        -Djavax.jdo.option.ConnectionPassword=hive
+        -Dhive.metastore.uris=thrift://hive-metastore:9083
+        -Dhive.metastore.warehouse.dir=s3a://warehouse/
+        -Dfs.s3a.endpoint=http://minio:9000
+        -Dfs.s3a.access.key=minioadmin
+        -Dfs.s3a.secret.key=minioadmin
+        -Dfs.s3a.path.style.access=true
+    volumes:
+      - ./hive/conf/hive-site.xml:/opt/hive/conf/hive-site.xml:ro
+      - ./scripts/init-db.sql:/docker-entrypoint-initdb.d/init.sql
+      - ./jars/postgresql-42.7.5.jar:/opt/hive/lib/postgres.jar
+      - ./jars/hadoop-aws-3.3.4.jar:/opt/hive/lib/hadoop-aws-3.3.4.jar:ro
+      - ./jars/aws-java-sdk-bundle-1.12.262.jar:/opt/hive/lib/aws-java-sdk-bundle-1.12.262.jar:ro
+    ports:
+      - "9083:9083"
+    networks:
+      - data_net
+    command: /bin/bash -c "/opt/hive/bin/schematool -dbType postgres -initSchema && /opt/hive/bin/hive --service metastore"
+
+  spark:
+    image: tabulario/spark-iceberg:latest
+    container_name: processing-spark
+    entrypoint: >
+      /bin/bash -c "
+      pip install --no-cache-dir boto3 --quiet &&
+      exec ./entrypoint.sh notebook
+      "
+    environment:
+      - SPARK_DRIVER_MEMORY=4G
+      - SPARK_EXECUTOR_MEMORY=4G
+      - AWS_ACCESS_KEY_ID=minioadmin
+      - AWS_SECRET_ACCESS_KEY=minioadmin
+      - AWS_REGION=us-east-1
+      - AWS_S3_ENDPOINT=http://minio:9000
+    ports:
+      - "8888:8888" # Jupyter Lab
+      - "8081:8081" # Spark UI
+    volumes:
+      - ./flows:/home/iceberg/notebooks/flows # Compartilha scripts
+      - ./spark/conf/spark-defaults.conf:/opt/spark/conf/spark-defaults.conf:ro
+      - ./jars/hadoop-aws-3.3.4.jar:/opt/spark/jars/hadoop-aws-3.3.4.jar:ro
+      - ./jars/aws-java-sdk-bundle-1.12.262.jar:/opt/spark/jars/aws-java-sdk-bundle-1.12.262.jar:ro
+    depends_on:
+      - minio
+      - hive-metastore
+    networks:
+      - data_net
+
+  trino:
+    image: trinodb/trino:469
+    container_name: trino
+    depends_on:
+      - hive-metastore
+      - minio
+    ports:
+      - "8085:8080"
+    volumes:
+      - ./trino/etc:/etc/trino
+      - ./trino/catalog:/etc/trino/catalog
+    networks:
+      - data_net
+
+  prefect-server:
+    image: prefecthq/prefect:2.20-python3.11
+    container_name: prefect-server
+    command: prefect server start --host 0.0.0.0
+    environment:
+      PREFECT_API_URL: http://prefect-server:4200/api
+      PREFECT_SERVER_API_HOST: 0.0.0.0
+      PREFECT_API_DATABASE_CONNECTION_URL: postgresql+asyncpg://prefect:prefect@postgres:5432/prefect
+      PREFECT_SERVER_DATABASE_CONNECTION_URL: postgresql+asyncpg://prefect:prefect@postgres:5432/prefect
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "4200:4200"
+    volumes:
+      - ./flows:/opt/prefect/flows
+    networks:
+      - data_net
+
+  prefect-worker:
+    image: prefecthq/prefect:2.20-python3.11
+    container_name: prefect-worker
+    working_dir: /opt/prefect/flows
+    entrypoint: >
+      /bin/bash -c "
+      apt-get update -qq && apt-get install -y -qq docker.io >/dev/null 2>&1 &&
+      pip install --no-cache-dir boto3 confluent-kafka pandas pyarrow faker &&
+      sleep 10 &&
+      prefect work-pool create default-pool --type process 2>/dev/null || true &&
+      prefect deploy --all &&
+      prefect worker start --pool default-pool
+      "
+    environment:
+      PREFECT_API_URL: http://prefect-server:4200/api
+    volumes:
+      - ./flows:/opt/prefect/flows
+      - /var/run/docker.sock:/var/run/docker.sock
+    depends_on:
+      - prefect-server
+    networks:
+      - data_net
+
+  dbt:
+    build:
+      context: .
+      dockerfile: ./dbt/Dockerfile.dbt
+    container_name: dbt 
+    command: sleep infinity
+    volumes:
+      - ./dbt:/usr/app
+      - ./dbt/profiles.yml:/root/.dbt/profiles.yml
+    depends_on:
+      - trino
+    networks:
+      - data_net
+
+  ingestion-batch:
+    image: python:3.11-slim
+    container_name: ingestion-batch
+    working_dir: /app
+    command: /bin/sh -c "pip install --no-cache-dir -r requirements.txt && python batch_generator.py"
+    volumes:
+      - ./ingestion:/app
+    depends_on:
+      - minio
+    networks:
+     - data_net
+
+  ingestion-stream-producer:
+    image: python:3.11-slim
+    container_name: ingestion-stream-producer
+    working_dir: /app
+    command: /bin/sh -c "pip install --no-cache-dir -r requirements.txt && python streaming_producer.py"
+    volumes:
+      - ./ingestion:/app
+    depends_on:
+      - redpanda
+    networks:
+      - data_net
+
+  # ingestion-stream-consumer:
+  #   image: python:3.11-slim
+  #   container_name: ingestion-stream-consumer
+  #   working_dir: /app
+  #   command: /bin/sh -c "pip install --no-cache-dir -r requirements.txt && python streaming_consumer_to_bronze.py"
+  #   volumes:
+  #     - ./ingestion:/app
+  #   depends_on:
+  #     - redpanda
+  #     - minio
+  #   networks:
+  #     - data_net
+
+  streamlit:
+    image: python:3.11-slim
+    container_name: streamlit
+    working_dir: /app
+    command: /bin/sh -c "pip install --no-cache-dir -r requirements.txt && streamlit run app.py --server.port=8501 --server.address=0.0.0.0"
+    volumes:
+      - ./streamlit:/app
+    depends_on:
+      - minio
+    ports:
+      - "8501:8501"
+    networks:
+      - data_net

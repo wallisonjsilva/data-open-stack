@@ -1,0 +1,3075 @@
+{
+  "clientes": [
+    {
+      "id_cliente": "fcdee276-665e-4a0c-96b9-79805f502865",
+      "nome": "Bernardo da Rocha",
+      "cpf": "708.914.536-01",
+      "email": "davi-lucca43@example.org",
+      "endereco": "Quadra de Melo, Araguaia, 85422764 Barbosa / GO",
+      "data_cadastro": "2026-01-01"
+    },
+    {
+      "id_cliente": "84e719f8-66c7-49de-8b98-3f4a11f859c9",
+      "nome": "Antonella Pires",
+      "cpf": "452.890.376-83",
+      "email": "yan04@example.org",
+      "endereco": "Recanto Julia Souza, 50, Cardoso, 39595492 da Cunha / GO",
+      "data_cadastro": "2024-07-17"
+    },
+    {
+      "id_cliente": "d7690c5f-2eea-4e9a-849e-bed230e893ea",
+      "nome": "Sr. Otávio Ramos",
+      "cpf": "613.042.578-35",
+      "email": "fernando27@example.net",
+      "endereco": "Conjunto Araújo, 851, Vila Ouro Minas, 39761983 Duarte do Norte / MG",
+      "data_cadastro": "2026-01-09"
+    },
+    {
+      "id_cliente": "d3113c39-e787-4524-9d54-558f8248a22a",
+      "nome": "Emanuelly Vieira",
+      "cpf": "805.796.132-59",
+      "email": "montenegroluigi@example.com",
+      "endereco": "Favela Otávio Pacheco, 54, Túnel De Ibirité, 56703-183 Fogaça / PA",
+      "data_cadastro": "2026-03-07"
+    },
+    {
+      "id_cliente": "3f8d3921-91d7-4c83-82fd-b41dd77381b4",
+      "nome": "Davi Luiz Nogueira",
+      "cpf": "047.312.695-80",
+      "email": "joao-pedropereira@example.com",
+      "endereco": "Viaduto Montenegro, 22, Belvedere, 91053733 das Neves de Mendes / AP",
+      "data_cadastro": "2024-09-09"
+    },
+    {
+      "id_cliente": "8475834b-f3a5-45bd-b25b-a0880ff11c6c",
+      "nome": "Lucca Melo",
+      "cpf": "976.128.304-69",
+      "email": "thiagomendonca@example.org",
+      "endereco": "Vale de Barbosa, 41, Santa Efigênia, 20725791 da Conceição do Campo / PI",
+      "data_cadastro": "2024-07-06"
+    },
+    {
+      "id_cliente": "331115e4-97a8-431b-b786-3d61ef34e0d3",
+      "nome": "Lívia Novaes",
+      "cpf": "468.573.102-62",
+      "email": "acorreia@example.com",
+      "endereco": "Jardim de Pinto, 6, Mineirão, 57359089 Oliveira / RJ",
+      "data_cadastro": "2025-03-02"
+    },
+    {
+      "id_cliente": "de5eae81-7abe-4a7c-a9da-8e0dd184c57a",
+      "nome": "Larissa Ferreira",
+      "cpf": "274.319.680-78",
+      "email": "olivia98@example.org",
+      "endereco": "Recanto Carvalho, 359, Bom Jesus, 35602-150 Cunha de Cavalcante / AM",
+      "data_cadastro": "2024-08-20"
+    },
+    {
+      "id_cliente": "36ee08b7-a648-42cc-baab-7a3095cfdc68",
+      "nome": "Pedro Miguel Abreu",
+      "cpf": "581.674.392-91",
+      "email": "alexia28@example.org",
+      "endereco": "Distrito Daniela Fernandes, 53, Aeroporto, 54448-820 Aparecida da Serra / RO",
+      "data_cadastro": "2026-02-07"
+    },
+    {
+      "id_cliente": "0f05cba8-b55e-4f8e-a44e-72995c81fa83",
+      "nome": "Dr. Raul Sá",
+      "cpf": "671.394.508-20",
+      "email": "casa-grandemaria-fernanda@example.org",
+      "endereco": "Pátio de Montenegro, 92, Santa Rosa, 92201-539 Pimenta / TO",
+      "data_cadastro": "2026-01-02"
+    },
+    {
+      "id_cliente": "fb7cbf4d-d339-4cb5-bfa4-e67fb5c21fa5",
+      "nome": "Luiz Otávio Freitas",
+      "cpf": "540.876.193-20",
+      "email": "danilobarros@example.org",
+      "endereco": "Vereda de Cardoso, 46, União, 31588-414 Lima do Campo / DF",
+      "data_cadastro": "2024-06-06"
+    },
+    {
+      "id_cliente": "1c48b0a7-434c-4045-bf6b-cac5bf388f5d",
+      "nome": "Vinícius Souza",
+      "cpf": "274.935.601-61",
+      "email": "bcorreia@example.net",
+      "endereco": "Praia Ana Laura Teixeira, 50, Horto, 28151-550 Lopes / RR",
+      "data_cadastro": "2025-10-05"
+    },
+    {
+      "id_cliente": "01c45426-9241-4d8c-a1cc-7b7c8eb833cf",
+      "nome": "Olívia Fogaça",
+      "cpf": "042.195.386-15",
+      "email": "wandrade@example.org",
+      "endereco": "Jardim Souza, 49, Vila Suzana Segunda Seção, 49599-581 da Cruz do Amparo / RO",
+      "data_cadastro": "2024-09-11"
+    },
+    {
+      "id_cliente": "12a94ec7-7bdb-401e-9ac9-f7257a763bcb",
+      "nome": "Lorenzo Cavalcanti",
+      "cpf": "763.142.509-43",
+      "email": "luara72@example.net",
+      "endereco": "Pátio Yasmin Nascimento, 40, Vila Nova Gameleira 3ª Seção, 17737-084 Vasconcelos do Campo / CE",
+      "data_cadastro": "2025-06-08"
+    },
+    {
+      "id_cliente": "3b66f86b-e965-4aef-9499-a48341219a5d",
+      "nome": "Aurora Almeida",
+      "cpf": "593.207.681-02",
+      "email": "lunna00@example.com",
+      "endereco": "Quadra Francisco Teixeira, 31, Tiradentes, 51193-540 Rodrigues / GO",
+      "data_cadastro": "2026-01-01"
+    },
+    {
+      "id_cliente": "0c3ebea1-3ba0-4de9-95ef-346014d6fa38",
+      "nome": "Emanuella Lima",
+      "cpf": "530.827.916-03",
+      "email": "fariasmaria-liz@example.com",
+      "endereco": "Morro de Rodrigues, 515, Marieta 1ª Seção, 52181-294 Novaes / BA",
+      "data_cadastro": "2024-12-04"
+    },
+    {
+      "id_cliente": "84ef04f6-2085-48c4-99fd-edcb01f742c5",
+      "nome": "Luana Rocha",
+      "cpf": "653.479.281-82",
+      "email": "camargoaylla@example.net",
+      "endereco": "Campo Souza, 77, Vila Piratininga Venda Nova, 01710268 Pereira de Nogueira / TO",
+      "data_cadastro": "2024-09-21"
+    },
+    {
+      "id_cliente": "faacaf23-518a-4ea0-a668-231ae578cf1b",
+      "nome": "Dr. Theo Lima",
+      "cpf": "291.467.580-11",
+      "email": "miguel20@example.com",
+      "endereco": "Sítio Mariah Andrade, 1, Santo Antônio, 49712034 da Rosa / PB",
+      "data_cadastro": "2024-06-16"
+    },
+    {
+      "id_cliente": "b41b0496-35af-46e1-96ef-2e4899263531",
+      "nome": "Maria Vitória Novaes",
+      "cpf": "467.593.102-25",
+      "email": "luisa58@example.com",
+      "endereco": "Feira de da Mata, São Jorge 3ª Seção, 25608983 Pastor / PE",
+      "data_cadastro": "2026-03-01"
+    },
+    {
+      "id_cliente": "3fcc1108-fc48-4db2-921b-ff67385a75e8",
+      "nome": "Beatriz Aparecida",
+      "cpf": "125.937.804-79",
+      "email": "pintogustavo@example.org",
+      "endereco": "Jardim Alícia Vasconcelos, Vila Nossa Senhora Do Rosário, 36956425 Nunes Paulista / SP",
+      "data_cadastro": "2024-07-17"
+    },
+    {
+      "id_cliente": "7eddff58-f757-4ce0-9a28-41610b484b20",
+      "nome": "João Miguel Borges",
+      "cpf": "518.970.342-88",
+      "email": "ravileao@example.net",
+      "endereco": "Aeroporto Araújo, 93, Ernesto Nascimento, 14835-431 Ferreira de Moreira / CE",
+      "data_cadastro": "2024-09-19"
+    },
+    {
+      "id_cliente": "6bd828fe-7ed2-4db0-9d9b-5c314f1bf544",
+      "nome": "Júlia Monteiro",
+      "cpf": "321.069.584-98",
+      "email": "wmendonca@example.org",
+      "endereco": "Vale Eloá Pires, Conjunto Jatoba, 60419931 Costela / PR",
+      "data_cadastro": "2025-10-02"
+    },
+    {
+      "id_cliente": "c98b33f1-7abb-4d6f-9295-e3341f15bb73",
+      "nome": "Ana Luiza Aragão",
+      "cpf": "714.692.058-58",
+      "email": "daniel33@example.org",
+      "endereco": "Pátio Cavalcanti, 346, Vila Nova, 06791-558 Nunes / RR",
+      "data_cadastro": "2026-03-05"
+    },
+    {
+      "id_cliente": "19276229-1799-44e4-a0f4-51f139ddf9c8",
+      "nome": "Lara Rocha",
+      "cpf": "524.603.179-99",
+      "email": "joaocostela@example.org",
+      "endereco": "Jardim de Barros, 3, Minas Brasil, 04173-818 Melo / PA",
+      "data_cadastro": "2025-04-21"
+    },
+    {
+      "id_cliente": "7358a8b5-cc0b-4e41-b95b-3df3e56daca9",
+      "nome": "Carlos Eduardo Freitas",
+      "cpf": "132.560.487-90",
+      "email": "ana-cecilia53@example.org",
+      "endereco": "Vila Bento Barros, 71, Barreiro, 56932457 Guerra / MA",
+      "data_cadastro": "2025-12-28"
+    },
+    {
+      "id_cliente": "57ac37f0-feba-46e2-93fe-18daa3ccef0a",
+      "nome": "Isaque Alves",
+      "cpf": "681.032.957-95",
+      "email": "antonellaguerra@example.com",
+      "endereco": "Vila de Cavalcante, Funcionários, 09111975 Abreu do Galho / PE",
+      "data_cadastro": "2025-07-17"
+    },
+    {
+      "id_cliente": "0bebd8ef-67c4-4ce2-b102-835317391d64",
+      "nome": "Dr. Davi Miguel Duarte",
+      "cpf": "057.962.341-61",
+      "email": "maria-ceciliacamara@example.com",
+      "endereco": "Ladeira Casa Grande, 93, Taquaril, 37028651 Rios / PA",
+      "data_cadastro": "2025-07-17"
+    },
+    {
+      "id_cliente": "47676611-210a-4e9e-8876-7b3b3149c711",
+      "nome": "Josué Santos",
+      "cpf": "506.139.472-07",
+      "email": "britoana-carolina@example.com",
+      "endereco": "Vila Lívia Andrade, Comiteco, 92893-400 Camargo / MT",
+      "data_cadastro": "2024-04-05"
+    },
+    {
+      "id_cliente": "b778db2c-43ed-4792-868d-30a19b65f8a7",
+      "nome": "Dr. Nathan Silva",
+      "cpf": "817.905.462-49",
+      "email": "paulo80@example.net",
+      "endereco": "Lagoa de Duarte, Tiradentes, 21045-134 Monteiro / RR",
+      "data_cadastro": "2025-05-04"
+    },
+    {
+      "id_cliente": "3a61db43-95a1-4486-a965-8595996c7da4",
+      "nome": "Davi Luiz Cavalcante",
+      "cpf": "632.795.041-80",
+      "email": "fcasa-grande@example.net",
+      "endereco": "Rua de Araújo, 304, Tirol, 28395609 da Mota Grande / GO",
+      "data_cadastro": "2024-12-16"
+    },
+    {
+      "id_cliente": "48f58470-5468-4a5b-91f7-f6d45e6bdf0d",
+      "nome": "Sr. Raul da Mata",
+      "cpf": "720.549.136-34",
+      "email": "acunha@example.org",
+      "endereco": "Largo Jesus, 46, Palmares, 12143381 Sousa das Flores / DF",
+      "data_cadastro": "2024-07-15"
+    },
+    {
+      "id_cliente": "b270955c-6a6d-4be4-a33b-b7c745a46702",
+      "nome": "Liz da Conceição",
+      "cpf": "357.692.410-80",
+      "email": "davi-lucasrezende@example.com",
+      "endereco": "Praia Teixeira, 55, Planalto, 09923-836 Moreira da Prata / PA",
+      "data_cadastro": "2024-06-26"
+    },
+    {
+      "id_cliente": "ff87cdf2-37f7-435b-99cb-e2c671b759a7",
+      "nome": "Bella Campos",
+      "cpf": "879.126.530-40",
+      "email": "pedro-henrique97@example.com",
+      "endereco": "Rua Miguel Andrade, 7, Lourdes, 71337-991 Dias / TO",
+      "data_cadastro": "2024-09-01"
+    },
+    {
+      "id_cliente": "5694e9ac-eb0c-4366-8897-ff1c071bf6bb",
+      "nome": "Emanuel da Cunha",
+      "cpf": "012.498.357-04",
+      "email": "milenapires@example.com",
+      "endereco": "Chácara Cavalcanti, 53, Pindorama, 37678-646 Costela / GO",
+      "data_cadastro": "2025-05-24"
+    },
+    {
+      "id_cliente": "e447aa03-3c88-4fa5-8666-9c34ad1488da",
+      "nome": "João Miguel da Mata",
+      "cpf": "657.402.398-00",
+      "email": "aragaocarolina@example.com",
+      "endereco": "Vila Joana Barbosa, 674, Vila Bandeirantes, 03586006 Teixeira de Vargas / AM",
+      "data_cadastro": "2025-05-04"
+    },
+    {
+      "id_cliente": "8320f915-a322-482c-bc77-a6860746c6c5",
+      "nome": "Srta. Maria Vitória Albuquerque",
+      "cpf": "517.034.286-17",
+      "email": "da-rochaoliver@example.com",
+      "endereco": "Pátio Sá, Antonio Ribeiro De Abreu 1ª Seção, 01908-845 Novais de das Neves / AC",
+      "data_cadastro": "2024-08-18"
+    },
+    {
+      "id_cliente": "bcc28c85-1762-476f-8662-c3f57b65fdab",
+      "nome": "Daniel Sá",
+      "cpf": "781.326.409-69",
+      "email": "vitor-gabrielnovais@example.com",
+      "endereco": "Loteamento Pires, 12, Nazare, 26329554 Pinto Alegre / RN",
+      "data_cadastro": "2025-03-24"
+    },
+    {
+      "id_cliente": "1cea83ba-b6b9-4ba1-992b-1b82a65d778a",
+      "nome": "Caleb Fernandes",
+      "cpf": "274.530.198-50",
+      "email": "iansilva@example.com",
+      "endereco": "Lagoa de da Rocha, 7, Aparecida, 95415959 Moreira de da Cunha / SP",
+      "data_cadastro": "2025-05-17"
+    },
+    {
+      "id_cliente": "ddea7989-912b-40be-818a-1933d7ecd025",
+      "nome": "Srta. Natália Silveira",
+      "cpf": "509.276.138-59",
+      "email": "pastoresther@example.com",
+      "endereco": "Condomínio Sousa, 93, Ernesto Nascimento, 44837-100 Pereira da Serra / SE",
+      "data_cadastro": "2024-04-27"
+    },
+    {
+      "id_cliente": "2a3bec96-df93-43c3-bbd3-430f56f7f67f",
+      "nome": "Carolina Moreira",
+      "cpf": "798.140.326-03",
+      "email": "juliasilva@example.net",
+      "endereco": "Lago Caio Fernandes, 884, Santa Rosa, 24740-086 Lopes / AC",
+      "data_cadastro": "2025-04-11"
+    },
+    {
+      "id_cliente": "01e0521d-a3ee-4420-b9ee-c93edead7fff",
+      "nome": "Dra. Júlia Duarte",
+      "cpf": "564.892.137-37",
+      "email": "vjesus@example.org",
+      "endereco": "Passarela Manuella Garcia, 54, Nova Granada, 00444461 Vasconcelos do Campo / PB",
+      "data_cadastro": "2026-02-26"
+    },
+    {
+      "id_cliente": "13c5de95-4e47-48ff-803b-b20da02e807d",
+      "nome": "Liam Garcia",
+      "cpf": "079.436.218-40",
+      "email": "asilveira@example.com",
+      "endereco": "Favela Dias, 82, Bonfim, 87085799 Sampaio / AC",
+      "data_cadastro": "2025-06-17"
+    },
+    {
+      "id_cliente": "7b9bac66-8c3d-4ebb-aa78-fa77ed2983ee",
+      "nome": "Isabela Vasconcelos",
+      "cpf": "685.024.971-11",
+      "email": "luara28@example.org",
+      "endereco": "Quadra Cardoso, 6, Outro, 97652-539 Camargo de Aragão / MA",
+      "data_cadastro": "2025-10-03"
+    },
+    {
+      "id_cliente": "c1117498-8bfe-4039-a066-50e29a8c39de",
+      "nome": "Davi Porto",
+      "cpf": "318.574.026-26",
+      "email": "pedro-henrique33@example.net",
+      "endereco": "Quadra Campos, Vila Maloca, 76186-846 Fogaça Paulista / TO",
+      "data_cadastro": "2025-03-19"
+    },
+    {
+      "id_cliente": "e99abfb0-24cb-4192-b332-858db94df370",
+      "nome": "Lorenzo Costela",
+      "cpf": "507.216.483-71",
+      "email": "gabriel34@example.org",
+      "endereco": "Distrito Nunes, 81, Barreiro, 67294411 Vieira / MT",
+      "data_cadastro": "2025-01-28"
+    },
+    {
+      "id_cliente": "0f8746bc-6088-403a-8aa8-3d987dc8e8f7",
+      "nome": "Theodoro Cassiano",
+      "cpf": "140.326.785-53",
+      "email": "andrademaite@example.org",
+      "endereco": "Aeroporto Ana Liz Oliveira, São Benedito, 37095-832 Rodrigues / MT",
+      "data_cadastro": "2025-04-20"
+    },
+    {
+      "id_cliente": "0555b1df-0f85-4db9-912c-bb97d06b8ed2",
+      "nome": "Marcela Abreu",
+      "cpf": "258.430.169-51",
+      "email": "maria-lauracavalcante@example.net",
+      "endereco": "Viela de Albuquerque, 719, Vila Tirol, 75907960 Borges do Oeste / SP",
+      "data_cadastro": "2025-10-20"
+    },
+    {
+      "id_cliente": "933db11f-1b84-4113-bfd3-96220e9bbc71",
+      "nome": "Srta. Hadassa Sales",
+      "cpf": "351.047.982-32",
+      "email": "ana-clara85@example.net",
+      "endereco": "Conjunto de Fogaça, 282, Conjunto Taquaril, 79536-475 Aparecida da Praia / AP",
+      "data_cadastro": "2025-06-13"
+    },
+    {
+      "id_cliente": "7fffcdf5-f22f-43a2-b99f-9bba4420ea32",
+      "nome": "Raul Sampaio",
+      "cpf": "539.867.412-91",
+      "email": "riosjoao-lucas@example.com",
+      "endereco": "Viaduto Maya Fogaça, 4, Vila Da Amizade, 95968839 Nascimento de Araújo / RO",
+      "data_cadastro": "2025-01-11"
+    },
+    {
+      "id_cliente": "584fcbbb-b4c8-4fa6-b10a-ddefb871c1c1",
+      "nome": "Natália Vargas",
+      "cpf": "912.038.476-96",
+      "email": "levi08@example.net",
+      "endereco": "Sítio de Casa Grande, 894, Nova Floresta, 22932622 Pinto / RJ",
+      "data_cadastro": "2025-09-06"
+    },
+    {
+      "id_cliente": "a57f9aff-1918-4d9d-ad0d-9095390e4a64",
+      "nome": "Calebe Araújo",
+      "cpf": "941.853.062-70",
+      "email": "luanada-mota@example.net",
+      "endereco": "Rodovia Lima, 957, Minaslandia, 84238493 Nogueira / MA",
+      "data_cadastro": "2025-11-18"
+    },
+    {
+      "id_cliente": "ddb8b70c-e6c4-4535-b514-01143493b0b7",
+      "nome": "Benjamim Lima",
+      "cpf": "482.506.937-10",
+      "email": "arthur92@example.net",
+      "endereco": "Trecho Gabriela Gomes, 21, Boa União 2ª Seção, 90711-347 Montenegro / GO",
+      "data_cadastro": "2025-04-15"
+    },
+    {
+      "id_cliente": "01ec15ee-a739-45bd-96e4-101821f80cd8",
+      "nome": "Srta. Manuela Lima",
+      "cpf": "670.951.284-30",
+      "email": "laviniasouza@example.org",
+      "endereco": "Avenida de Porto, 81, Conjunto Jatoba, 50518-560 Albuquerque Grande / PR",
+      "data_cadastro": "2024-11-01"
+    },
+    {
+      "id_cliente": "3a4e7d9e-a455-47d6-8fdb-7c349311c7b6",
+      "nome": "Eduardo Correia",
+      "cpf": "398.761.502-86",
+      "email": "ana-luiza29@example.com",
+      "endereco": "Residencial Câmara, 80, Vila Nova, 92410-564 Siqueira do Oeste / RR",
+      "data_cadastro": "2025-05-15"
+    },
+    {
+      "id_cliente": "803bcec8-41f5-44ac-ae93-352bc0d9929c",
+      "nome": "Sr. Rafael Rodrigues",
+      "cpf": "302.684.791-78",
+      "email": "pietrocastro@example.org",
+      "endereco": "Ladeira de Pires, 62, Conjunto São Francisco De Assis, 69832956 Monteiro da Mata / SE",
+      "data_cadastro": "2025-04-18"
+    },
+    {
+      "id_cliente": "19988057-3e5e-4cc5-accf-85041d8b39a2",
+      "nome": "Isaque Abreu",
+      "cpf": "804.791.352-23",
+      "email": "laura07@example.org",
+      "endereco": "Colônia de Farias, 88, Vila São Rafael, 05927-803 Cunha / DF",
+      "data_cadastro": "2025-12-24"
+    },
+    {
+      "id_cliente": "60cc61b8-d7c4-431b-b4fe-4d94d4454c9a",
+      "nome": "Henry Gabriel Nascimento",
+      "cpf": "902.384.761-03",
+      "email": "ana-laura43@example.net",
+      "endereco": "Avenida Lopes, 35, Nova Esperança, 53459-433 Pimenta / CE",
+      "data_cadastro": "2025-08-15"
+    },
+    {
+      "id_cliente": "8c6f96bf-22ae-408f-9c29-8c20f4f4b47c",
+      "nome": "Emanuella Novaes",
+      "cpf": "983.016.274-50",
+      "email": "leandro73@example.net",
+      "endereco": "Viaduto de Teixeira, 54, Ápia, 66719-349 Guerra / RN",
+      "data_cadastro": "2025-09-15"
+    },
+    {
+      "id_cliente": "54236642-37cd-452e-90e6-628519e56cbf",
+      "nome": "Rafael Lopes",
+      "cpf": "164.857.932-91",
+      "email": "olivia53@example.org",
+      "endereco": "Rodovia de Mendonça, 610, Vila Calafate, 50308394 Cavalcanti / TO",
+      "data_cadastro": "2024-05-20"
+    },
+    {
+      "id_cliente": "7599869a-e595-46d8-be53-a9b7a3708a17",
+      "nome": "Dr. Matheus Câmara",
+      "cpf": "794.286.510-01",
+      "email": "eloamoura@example.net",
+      "endereco": "Distrito de Nunes, 25, Vila Ouro Minas, 63920-644 Câmara / DF",
+      "data_cadastro": "2024-07-09"
+    },
+    {
+      "id_cliente": "dc154e01-db90-4843-b45f-430b0a5b5e68",
+      "nome": "Luiza Borges",
+      "cpf": "031.754.269-99",
+      "email": "camposlavinia@example.net",
+      "endereco": "Aeroporto Rodrigo Vasconcelos, 91, Vila Jardim São José, 56974-957 Abreu / AP",
+      "data_cadastro": "2025-09-26"
+    },
+    {
+      "id_cliente": "55b08212-abff-47e4-8dfe-2e626f2022b2",
+      "nome": "Carlos Eduardo Peixoto",
+      "cpf": "896.754.032-92",
+      "email": "leonardoalbuquerque@example.com",
+      "endereco": "Favela Vicente Aragão, Castanheira, 65985373 Pires da Serra / PI",
+      "data_cadastro": "2024-09-29"
+    },
+    {
+      "id_cliente": "f771b4e5-e5b6-4e11-a1cb-be54f19afe38",
+      "nome": "Arthur Miguel Cavalcanti",
+      "cpf": "135.087.246-62",
+      "email": "raquel35@example.net",
+      "endereco": "Ladeira Peixoto, 8, Nova Cachoeirinha, 67677716 Borges Verde / RN",
+      "data_cadastro": "2024-06-27"
+    },
+    {
+      "id_cliente": "d069ee57-e8a0-4957-92c8-2689d42867ca",
+      "nome": "Juliana da Paz",
+      "cpf": "243.095.816-33",
+      "email": "lavinia63@example.org",
+      "endereco": "Lago de Almeida, 16, Vila Jardim Leblon, 54053593 Vargas / RR",
+      "data_cadastro": "2025-02-17"
+    },
+    {
+      "id_cliente": "1dc5aad9-de19-4048-9309-1bb6dd0676f5",
+      "nome": "Enzo Gabriel Macedo",
+      "cpf": "596.870.312-12",
+      "email": "joao-guilhermepastor@example.net",
+      "endereco": "Fazenda Vitor Gabriel Araújo, 20, Ademar Maldonado, 01933801 Costa / CE",
+      "data_cadastro": "2025-12-22"
+    },
+    {
+      "id_cliente": "fb281edf-840a-4060-b55f-e277591c61c8",
+      "nome": "Dr. Arthur Miguel Viana",
+      "cpf": "450.123.678-71",
+      "email": "isabelly24@example.org",
+      "endereco": "Favela de Cassiano, 73, Santa Cruz, 27773750 Pinto de Lopes / PI",
+      "data_cadastro": "2025-07-09"
+    },
+    {
+      "id_cliente": "18268101-4302-416f-845e-8763016d2170",
+      "nome": "Vitor Gabriel Jesus",
+      "cpf": "792.635.104-07",
+      "email": "oliver44@example.org",
+      "endereco": "Setor de Sales, 13, Nova Esperança, 04972-192 da Rocha / SE",
+      "data_cadastro": "2025-09-15"
+    },
+    {
+      "id_cliente": "1555a9df-a38d-48f3-bf78-e781ccb70f00",
+      "nome": "Ryan Sales",
+      "cpf": "018.632.749-87",
+      "email": "leonardosilveira@example.net",
+      "endereco": "Área de da Paz, Beija Flor, 00573-390 Cavalcante / GO",
+      "data_cadastro": "2025-04-25"
+    },
+    {
+      "id_cliente": "bd1edc2b-24d2-4809-a15f-6aef36b1d850",
+      "nome": "João Pedro Castro",
+      "cpf": "083.597.142-23",
+      "email": "davimontenegro@example.net",
+      "endereco": "Setor de Pires, 9, Savassi, 32786-696 Barros / AM",
+      "data_cadastro": "2024-11-01"
+    },
+    {
+      "id_cliente": "8e186b39-ebad-40be-8404-be903a4cc416",
+      "nome": "Sofia Monteiro",
+      "cpf": "645.391.207-43",
+      "email": "pietroda-rosa@example.com",
+      "endereco": "Viaduto de da Luz, 73, Anchieta, 70691584 Casa Grande da Mata / MT",
+      "data_cadastro": "2024-12-26"
+    },
+    {
+      "id_cliente": "3b9c8919-0357-496a-be38-c30a8088309c",
+      "nome": "Lunna Freitas",
+      "cpf": "094.635.127-99",
+      "email": "barbosasophie@example.org",
+      "endereco": "Rodovia Catarina da Luz, 32, Vila Cemig, 89730756 Abreu de Minas / SP",
+      "data_cadastro": "2024-06-23"
+    },
+    {
+      "id_cliente": "9b2ef068-c16a-4f8e-8f68-2769e9c1477c",
+      "nome": "Sra. Maria Eduarda Campos",
+      "cpf": "260.785.913-12",
+      "email": "fgarcia@example.com",
+      "endereco": "Via de Ramos, 38, Concórdia, 92790-021 da Luz das Flores / SP",
+      "data_cadastro": "2025-08-21"
+    },
+    {
+      "id_cliente": "3eaa0784-287c-4326-8235-e98ab549256a",
+      "nome": "Dr. Rhavi da Costa",
+      "cpf": "609.837.512-77",
+      "email": "moreiraana-luiza@example.com",
+      "endereco": "Parque Guilherme da Paz, 96, Vila Puc, 31617414 Rocha / RS",
+      "data_cadastro": "2026-02-06"
+    },
+    {
+      "id_cliente": "1227341a-b621-461c-90d2-e9891ad8e47f",
+      "nome": "Mateus Moreira",
+      "cpf": "435.162.879-00",
+      "email": "asafe59@example.net",
+      "endereco": "Praça Pereira, São Francisco, 27326-880 Moura da Mata / PI",
+      "data_cadastro": "2025-08-11"
+    },
+    {
+      "id_cliente": "a340f627-1f27-4636-947e-9dc1d0a01feb",
+      "nome": "Davi Lucca Moraes",
+      "cpf": "935.107.426-99",
+      "email": "da-cruzvalentina@example.org",
+      "endereco": "Morro de Pinto, 23, Itapoa, 51618-947 Lopes / SE",
+      "data_cadastro": "2024-11-21"
+    },
+    {
+      "id_cliente": "d4f59914-0d81-4ac7-b6ba-b03b32296fe8",
+      "nome": "Isaac Pinto",
+      "cpf": "689.174.305-20",
+      "email": "gabrielly05@example.net",
+      "endereco": "Trevo Souza, 248, Pirineus, 43751117 Cassiano / AL",
+      "data_cadastro": "2024-11-05"
+    },
+    {
+      "id_cliente": "cbe34d6f-1064-48b7-9bde-51fd0598e2a1",
+      "nome": "Otto Albuquerque",
+      "cpf": "048.752.639-29",
+      "email": "abreuvitoria@example.com",
+      "endereco": "Sítio Ribeiro, 138, Luxemburgo, 13106072 Vieira / SC",
+      "data_cadastro": "2024-05-04"
+    },
+    {
+      "id_cliente": "0767f309-f3f7-4e61-8f73-02ee5b355a3e",
+      "nome": "Sr. João Miguel da Costa",
+      "cpf": "697.035.184-00",
+      "email": "brayanalves@example.com",
+      "endereco": "Passarela de Moura, 69, Vila Suzana Segunda Seção, 05852432 Melo Alegre / RO",
+      "data_cadastro": "2024-09-07"
+    },
+    {
+      "id_cliente": "d05a6bc9-4ddc-4e90-afba-f0a8717d7ade",
+      "nome": "Zoe Albuquerque",
+      "cpf": "691.853.207-30",
+      "email": "ralmeida@example.com",
+      "endereco": "Vale Ana Julia Ramos, 5, Serra, 93028-209 Novais de Marques / CE",
+      "data_cadastro": "2024-08-20"
+    },
+    {
+      "id_cliente": "9283321f-57e6-4e71-98ed-c8ab0b3f06e6",
+      "nome": "Sabrina Dias",
+      "cpf": "937.461.028-04",
+      "email": "mendoncayuri@example.com",
+      "endereco": "Viela de Pereira, 9, Flamengo, 09905-749 da Costa da Serra / RR",
+      "data_cadastro": "2024-03-28"
+    },
+    {
+      "id_cliente": "810e66af-149c-42f6-aa98-7a99e2d6d377",
+      "nome": "Bruna da Cunha",
+      "cpf": "864.291.750-49",
+      "email": "maria-luizasousa@example.org",
+      "endereco": "Viela Casa Grande, 61, Mangabeiras, 47688-431 Nascimento Verde / RR",
+      "data_cadastro": "2025-10-28"
+    },
+    {
+      "id_cliente": "bf9b2f5c-e7df-49cf-bb36-dd8feffbc27e",
+      "nome": "Helena Almeida",
+      "cpf": "087.146.325-35",
+      "email": "bellamoreira@example.org",
+      "endereco": "Ladeira Hellena Andrade, 14, Monte São José, 17558-034 Campos de Moreira / SC",
+      "data_cadastro": "2024-12-20"
+    },
+    {
+      "id_cliente": "d3349310-17cc-44b3-9f05-d7ec59beef63",
+      "nome": "Sara Pastor",
+      "cpf": "210.956.743-07",
+      "email": "juliaduarte@example.net",
+      "endereco": "Viela Laís Ramos, 8, Carmo, 28525-111 Fogaça do Campo / MS",
+      "data_cadastro": "2025-03-23"
+    },
+    {
+      "id_cliente": "a6a40555-a8b2-4fa1-b771-8daf9f0aeef7",
+      "nome": "Isaac Vieira",
+      "cpf": "027.196.354-99",
+      "email": "maria-julia79@example.org",
+      "endereco": "Estação de Casa Grande, 21, Vila Independencia 1ª Seção, 82963317 Rios de Peixoto / CE",
+      "data_cadastro": "2025-02-13"
+    },
+    {
+      "id_cliente": "3afdc420-94b9-4362-9724-e4562d667ab7",
+      "nome": "Eloá Costa",
+      "cpf": "213.507.468-35",
+      "email": "rioshelena@example.org",
+      "endereco": "Vale da Paz, 39, Vila Havaí, 35524-771 Ribeiro do Galho / DF",
+      "data_cadastro": "2025-01-09"
+    },
+    {
+      "id_cliente": "c29652e6-23f5-46ce-a2c8-1cb0b05af977",
+      "nome": "Heitor Teixeira",
+      "cpf": "972.406.513-80",
+      "email": "ianabreu@example.com",
+      "endereco": "Travessa de Pereira, 98, Conjunto Jatoba, 09218-317 Siqueira de Araújo / AL",
+      "data_cadastro": "2025-09-07"
+    },
+    {
+      "id_cliente": "5010efc4-30f8-4a31-871b-e61fee02d588",
+      "nome": "Maria Helena Vieira",
+      "cpf": "902.574.631-43",
+      "email": "rezendedavi-lucca@example.org",
+      "endereco": "Setor Isaque Santos, 23, Jardim Alvorada, 87320495 Borges / DF",
+      "data_cadastro": "2024-10-04"
+    },
+    {
+      "id_cliente": "333cce00-711d-4e80-b84e-eae58e3e3f45",
+      "nome": "Nicolas Vasconcelos",
+      "cpf": "398.765.102-40",
+      "email": "macedoalana@example.com",
+      "endereco": "Viaduto Hadassa Sales, 28, Vila De Sá, 34387833 Machado / AP",
+      "data_cadastro": "2025-06-20"
+    },
+    {
+      "id_cliente": "7cd51386-2b29-43eb-8f4e-6bd4fcf61ad2",
+      "nome": "Rodrigo Cunha",
+      "cpf": "149.062.758-85",
+      "email": "dalmeida@example.com",
+      "endereco": "Trevo Barros, 42, Santa Inês, 67458677 Silva da Mata / AM",
+      "data_cadastro": "2026-03-02"
+    },
+    {
+      "id_cliente": "d09d665e-4950-4a5c-9c9d-3b539d5de2c5",
+      "nome": "Caleb Cassiano",
+      "cpf": "326.905.718-03",
+      "email": "ggoncalves@example.com",
+      "endereco": "Área Lima, 40, Morro Dos Macacos, 80012-733 Nascimento das Flores / RO",
+      "data_cadastro": "2024-08-04"
+    },
+    {
+      "id_cliente": "44370abf-5902-4bce-a487-2ec5ea574c0d",
+      "nome": "Hellena Teixeira",
+      "cpf": "356.782.190-30",
+      "email": "juliana73@example.com",
+      "endereco": "Estação Aragão, 60, Suzana, 81566681 Castro do Galho / SE",
+      "data_cadastro": "2024-06-08"
+    },
+    {
+      "id_cliente": "301e06b7-ced1-414f-8a96-aff0b3dc4679",
+      "nome": "Enzo da Mata",
+      "cpf": "035.428.791-50",
+      "email": "wcunha@example.org",
+      "endereco": "Pátio Liz Guerra, 49, Manacas, 31209639 Correia / GO",
+      "data_cadastro": "2024-09-29"
+    },
+    {
+      "id_cliente": "db95ee2e-ed1e-458f-a42b-0e7a1fe033c2",
+      "nome": "Dra. Brenda Cassiano",
+      "cpf": "683.710.524-80",
+      "email": "mouraravi-lucca@example.org",
+      "endereco": "Largo de Marques, 9, Vila Paraíso, 12667-468 Sousa / RR",
+      "data_cadastro": "2025-07-16"
+    },
+    {
+      "id_cliente": "ee5a363f-c295-4a8f-8531-3da371f59e7c",
+      "nome": "Alana Castro",
+      "cpf": "542.781.690-94",
+      "email": "ucamara@example.org",
+      "endereco": "Lago de Farias, 63, Nova Granada, 95359-893 Farias das Flores / MA",
+      "data_cadastro": "2024-07-08"
+    },
+    {
+      "id_cliente": "1ebfe043-0142-44b4-88ad-bd5d66c0b67f",
+      "nome": "Laura Campos",
+      "cpf": "687.523.910-86",
+      "email": "maya49@example.net",
+      "endereco": "Avenida Daniel Camargo, 68, Vila Da Paz, 27027-351 Sales Paulista / RJ",
+      "data_cadastro": "2025-03-15"
+    },
+    {
+      "id_cliente": "9187594b-05d4-43b8-9120-90d62149ce0d",
+      "nome": "Vitor Gabriel Farias",
+      "cpf": "089.765.413-75",
+      "email": "pastoraylla@example.com",
+      "endereco": "Rua Benjamin Ramos, 60, Vila Maloca, 14772859 Leão do Campo / RN",
+      "data_cadastro": "2024-06-22"
+    },
+    {
+      "id_cliente": "72b9f475-6bd0-4153-b0cd-e50841bdbaa2",
+      "nome": "Maria Isis Pereira",
+      "cpf": "814.205.763-80",
+      "email": "joaquim34@example.net",
+      "endereco": "Trevo Lucca Fonseca, 900, Chácara Leonina, 26307969 Souza do Amparo / CE",
+      "data_cadastro": "2025-08-11"
+    },
+    {
+      "id_cliente": "715fef07-4f58-4c2c-b418-0683604df1c8",
+      "nome": "Alexandre Costa",
+      "cpf": "947.036.851-75",
+      "email": "maria-florda-cruz@example.com",
+      "endereco": "Pátio de Marques, 6, Funcionários, 78619-434 Viana de Fernandes / SC",
+      "data_cadastro": "2026-02-24"
+    },
+    {
+      "id_cliente": "c4f43e58-8498-4020-8f9c-5a3c342b9025",
+      "nome": "Maria Araújo",
+      "cpf": "305.816.427-08",
+      "email": "sampaioclarice@example.org",
+      "endereco": "Favela Isaac Souza, 44, Delta, 09108-828 Pimenta / MG",
+      "data_cadastro": "2024-06-22"
+    },
+    {
+      "id_cliente": "1fc0fca8-795a-405b-b825-7c3b33dff4bf",
+      "nome": "Luiz Felipe da Mota",
+      "cpf": "392.546.708-47",
+      "email": "matteo72@example.com",
+      "endereco": "Rodovia Henry Gabriel da Conceição, 930, Mangueiras, 91648-340 Cassiano / AP",
+      "data_cadastro": "2025-04-11"
+    },
+    {
+      "id_cliente": "7e39ded1-7fa9-4290-a245-8d74819fd189",
+      "nome": "Srta. Maria Júlia Abreu",
+      "cpf": "753.801.642-26",
+      "email": "ceciliarocha@example.com",
+      "endereco": "Fazenda Heloísa Melo, 77, Vila Mangueiras, 55853665 Abreu da Serra / PI",
+      "data_cadastro": "2025-06-03"
+    },
+    {
+      "id_cliente": "aeef4240-45a4-480c-8a05-9e80be0b297d",
+      "nome": "João Miguel Fogaça",
+      "cpf": "834.096.125-05",
+      "email": "barbosaanna-liz@example.com",
+      "endereco": "Campo Nascimento, 849, Santana Do Cafezal, 46857-235 Fogaça de Peixoto / ES",
+      "data_cadastro": "2025-03-20"
+    },
+    {
+      "id_cliente": "d44d298b-c566-41f8-bafb-0e9bb98aa2db",
+      "nome": "Maria Helena Fernandes",
+      "cpf": "358.097.461-01",
+      "email": "pnovais@example.com",
+      "endereco": "Rua de Pacheco, 1, Conjunto São Francisco De Assis, 91657225 Camargo / GO",
+      "data_cadastro": "2026-03-15"
+    },
+    {
+      "id_cliente": "c34a2b27-99a5-41a5-9603-f6767f7ca409",
+      "nome": "Sr. Vinícius Araújo",
+      "cpf": "374.512.068-07",
+      "email": "rmendes@example.org",
+      "endereco": "Estação Heitor Brito, 11, Alto Caiçaras, 55070-942 Rezende da Prata / AP",
+      "data_cadastro": "2026-01-18"
+    },
+    {
+      "id_cliente": "193ddb8b-df41-4015-aa81-f3359841d9cb",
+      "nome": "Sr. José Nascimento",
+      "cpf": "780.194.526-30",
+      "email": "galbuquerque@example.net",
+      "endereco": "Rodovia de da Paz, 7, Vila Sumaré, 66833836 Pereira de Aparecida / MT",
+      "data_cadastro": "2024-06-04"
+    },
+    {
+      "id_cliente": "18acb9dc-b06b-4a2b-afc6-f3492820d485",
+      "nome": "Bruno Freitas",
+      "cpf": "460.351.278-35",
+      "email": "duarteisis@example.org",
+      "endereco": "Praça de Alves, 79, Vila Sesc, 10416344 Sampaio da Praia / AP",
+      "data_cadastro": "2025-04-19"
+    },
+    {
+      "id_cliente": "29b2df66-c86c-40ca-942d-d45917ae5990",
+      "nome": "Sra. Luana Moraes",
+      "cpf": "960.817.253-59",
+      "email": "hviana@example.net",
+      "endereco": "Parque Larissa Cavalcante, 2, Paraíso, 46589442 Pastor / ES",
+      "data_cadastro": "2024-08-13"
+    },
+    {
+      "id_cliente": "8281a50e-9670-4e3d-a838-bf6bcb7fb2ac",
+      "nome": "Enzo Gabriel Vargas",
+      "cpf": "591.608.472-20",
+      "email": "da-cruzmaya@example.com",
+      "endereco": "Conjunto Pinto, 628, Aarão Reis, 02318-519 Silveira / DF",
+      "data_cadastro": "2024-04-09"
+    },
+    {
+      "id_cliente": "b3eb81fc-efcd-4c98-a912-b2092535f730",
+      "nome": "Pietro Aragão",
+      "cpf": "240.396.758-00",
+      "email": "pmartins@example.org",
+      "endereco": "Vereda Pacheco, 6, Santa Inês, 52091853 Câmara dos Dourados / AL",
+      "data_cadastro": "2025-10-07"
+    },
+    {
+      "id_cliente": "b6e748bd-254d-44a9-8e39-8051670e53a7",
+      "nome": "Mariah Machado",
+      "cpf": "942.583.061-42",
+      "email": "diasmaria-isis@example.net",
+      "endereco": "Colônia da Luz, 78, Conjunto São Francisco De Assis, 15014006 Monteiro / ES",
+      "data_cadastro": "2024-10-30"
+    },
+    {
+      "id_cliente": "31f3fdc5-1690-4d54-a8dd-eeead0ee7fb4",
+      "nome": "Joaquim Costela",
+      "cpf": "604.283.957-83",
+      "email": "gaparecida@example.org",
+      "endereco": "Colônia de Costela, 428, Conjunto Providencia, 79780-260 Pinto / TO",
+      "data_cadastro": "2024-12-26"
+    },
+    {
+      "id_cliente": "da83800d-091f-4844-8f69-da3fa80d305f",
+      "nome": "Alice da Cunha",
+      "cpf": "249.367.850-83",
+      "email": "santosalexandre@example.org",
+      "endereco": "Parque Dias, 6, Confisco, 39363302 Silva / PB",
+      "data_cadastro": "2025-11-16"
+    },
+    {
+      "id_cliente": "447b6750-47b7-4764-bbbd-0f2f4dd9641d",
+      "nome": "Daniela Nascimento",
+      "cpf": "157.928.064-11",
+      "email": "rezenderebeca@example.org",
+      "endereco": "Jardim Caldeira, 746, São Geraldo, 83865889 da Mota de Cavalcante / MT",
+      "data_cadastro": "2025-06-10"
+    },
+    {
+      "id_cliente": "bd64f65b-4e8a-40db-b3eb-39f9bd2e372f",
+      "nome": "Pietro Brito",
+      "cpf": "430.562.871-62",
+      "email": "zoeda-cunha@example.org",
+      "endereco": "Praia Moura, 551, Santa Cruz, 17365-105 Siqueira / MG",
+      "data_cadastro": "2024-03-20"
+    },
+    {
+      "id_cliente": "1b95323f-e9a6-461f-b3dc-12e08f646c07",
+      "nome": "Sr. Luiz Felipe Correia",
+      "cpf": "904.178.365-20",
+      "email": "teixeirafelipe@example.com",
+      "endereco": "Travessa de das Neves, 2, Marajó, 21356474 Silva Paulista / CE",
+      "data_cadastro": "2024-08-31"
+    },
+    {
+      "id_cliente": "44fdf61c-2698-45b9-a3e7-5ba9464b0d8a",
+      "nome": "Maria Vitória Cunha",
+      "cpf": "352.108.469-89",
+      "email": "rafaelamendes@example.org",
+      "endereco": "Ladeira Nunes, São Tomaz, 40649-715 Guerra do Norte / PI",
+      "data_cadastro": "2025-05-16"
+    },
+    {
+      "id_cliente": "59d13322-be7a-4b12-b4b4-fa86972da7c6",
+      "nome": "Lívia Novaes",
+      "cpf": "126.453.970-34",
+      "email": "joao-miguelteixeira@example.org",
+      "endereco": "Travessa Cardoso, 33, Santa Amelia, 38610292 Peixoto / RO",
+      "data_cadastro": "2025-03-16"
+    },
+    {
+      "id_cliente": "ef32bf1c-8866-45ef-bdfc-2a56819762c0",
+      "nome": "Sra. Cecilia Câmara",
+      "cpf": "134.508.762-44",
+      "email": "alexandre93@example.org",
+      "endereco": "Pátio Otto Pastor, 5, Maria Tereza, 49115712 Marques / PE",
+      "data_cadastro": "2025-12-03"
+    },
+    {
+      "id_cliente": "b06e8fda-c3ee-4aae-b579-741c48e14e66",
+      "nome": "Isadora Pacheco",
+      "cpf": "705.126.498-20",
+      "email": "mjesus@example.org",
+      "endereco": "Ladeira Azevedo, 487, Acaiaca, 57660-125 Leão de Castro / MG",
+      "data_cadastro": "2024-07-28"
+    },
+    {
+      "id_cliente": "72f157cb-9302-4c78-ae75-4a6f0f1f01c4",
+      "nome": "Beatriz Andrade",
+      "cpf": "428.761.509-30",
+      "email": "camargodiogo@example.org",
+      "endereco": "Vereda Novais, 67, Vila Da Amizade, 21357-868 Almeida dos Dourados / MS",
+      "data_cadastro": "2025-02-25"
+    },
+    {
+      "id_cliente": "7f07f3e5-06cc-4a03-b5f8-bc2c2bb1820f",
+      "nome": "Dr. Kaique Caldeira",
+      "cpf": "542.378.906-00",
+      "email": "da-cruzmatheus@example.org",
+      "endereco": "Quadra Cirino, 200, Indaiá, 47563055 da Rosa / AC",
+      "data_cadastro": "2024-12-10"
+    },
+    {
+      "id_cliente": "4ba2f2e7-b255-4b43-aa72-1fb9be397acd",
+      "nome": "Bella Costela",
+      "cpf": "437.651.280-07",
+      "email": "maria-flor73@example.com",
+      "endereco": "Parque Porto, 4, Jonas Veiga, 10521-005 Jesus da Praia / MS",
+      "data_cadastro": "2025-05-16"
+    },
+    {
+      "id_cliente": "bf30f2e5-3438-4031-98b7-d303061a6780",
+      "nome": "Maria Eduarda Marques",
+      "cpf": "260.385.179-95",
+      "email": "laura43@example.org",
+      "endereco": "Parque Costa, 461, Carlos Prates, 99109631 Silva da Mata / AL",
+      "data_cadastro": "2025-10-31"
+    },
+    {
+      "id_cliente": "2e7c5a4d-b41b-43a4-ac87-99b85ef6cd6d",
+      "nome": "Rhavi Lopes",
+      "cpf": "831.965.420-33",
+      "email": "jesuspietro@example.org",
+      "endereco": "Lago Gabrielly Sampaio, Inconfidência, 39498422 Silveira de Cavalcante / MA",
+      "data_cadastro": "2025-03-20"
+    },
+    {
+      "id_cliente": "809ba997-4fc5-4ee1-b3a3-510033fa2af0",
+      "nome": "Maria Vitória Rios",
+      "cpf": "357.216.940-25",
+      "email": "casa-grandevitoria@example.com",
+      "endereco": "Lagoa de Machado, 52, Araguaia, 31207-947 Cunha das Pedras / RO",
+      "data_cadastro": "2025-02-02"
+    },
+    {
+      "id_cliente": "9ff899d6-701c-46ce-a86b-5a8fcec94a2b",
+      "nome": "Isaque Sales",
+      "cpf": "260.518.937-68",
+      "email": "antonella75@example.net",
+      "endereco": "Alameda de Jesus, 29, Palmares, 52346569 Duarte / ES",
+      "data_cadastro": "2025-12-25"
+    },
+    {
+      "id_cliente": "19bc9c19-9e49-4d36-b912-1c8ddd3d3b8d",
+      "nome": "Luiz Henrique Peixoto",
+      "cpf": "981.207.456-20",
+      "email": "qnovais@example.com",
+      "endereco": "Viela de Ribeiro, Vila Tirol, 41342-427 Aparecida / TO",
+      "data_cadastro": "2024-11-07"
+    },
+    {
+      "id_cliente": "855e78cb-a34c-4ce0-af0d-827285123c2d",
+      "nome": "João Guilherme Campos",
+      "cpf": "276.843.150-80",
+      "email": "wdas-neves@example.org",
+      "endereco": "Estrada Igor Barros, 3, Vila Califórnia, 56207342 Costa / RJ",
+      "data_cadastro": "2026-01-07"
+    },
+    {
+      "id_cliente": "2b2b14ec-c884-4d80-85e5-65e289536a4f",
+      "nome": "Caio da Mata",
+      "cpf": "403.721.658-26",
+      "email": "cramos@example.net",
+      "endereco": "Fazenda de Pires, 19, Boa Viagem, 29069919 Sá de Minas / DF",
+      "data_cadastro": "2025-05-25"
+    },
+    {
+      "id_cliente": "92c29491-5e17-4640-b0cb-6e624a9ce14b",
+      "nome": "Gustavo Albuquerque",
+      "cpf": "549.027.186-85",
+      "email": "araujosophie@example.com",
+      "endereco": "Fazenda Maitê Teixeira, 29, Dom Silverio, 02697-587 Cardoso de Minas / TO",
+      "data_cadastro": "2025-07-25"
+    },
+    {
+      "id_cliente": "636c1d46-0fce-4710-9ee2-0c190c35c224",
+      "nome": "Dr. Luiz Miguel Pacheco",
+      "cpf": "039.176.254-07",
+      "email": "valentim71@example.net",
+      "endereco": "Condomínio Antonella Siqueira, 4, Universitário, 54723-254 Aparecida / PR",
+      "data_cadastro": "2024-06-21"
+    },
+    {
+      "id_cliente": "86faf731-0ff1-49bf-a97f-27ef39441f02",
+      "nome": "Mariane Monteiro",
+      "cpf": "153.209.764-61",
+      "email": "zandrade@example.net",
+      "endereco": "Lago Camila Aparecida, 76, Vila Jardim Montanhes, 73370-261 da Cruz / PB",
+      "data_cadastro": "2025-08-09"
+    },
+    {
+      "id_cliente": "cad896a2-26a0-4e06-8fd7-c495bc3c9013",
+      "nome": "Brenda Rezende",
+      "cpf": "564.071.829-30",
+      "email": "luanateixeira@example.net",
+      "endereco": "Viela Fonseca, Vila Paris, 40546255 Abreu de Castro / SP",
+      "data_cadastro": "2025-09-07"
+    },
+    {
+      "id_cliente": "c190f805-5773-49b4-9dbb-bb773fea6e5d",
+      "nome": "Ester Pereira",
+      "cpf": "814.239.765-09",
+      "email": "naraujo@example.org",
+      "endereco": "Setor Maria Isis Cavalcanti, 35, Vila Jardim Montanhes, 29692681 Gomes Paulista / MT",
+      "data_cadastro": "2024-08-07"
+    },
+    {
+      "id_cliente": "7d19fb3c-90c5-4bb0-b370-6062e22ff72a",
+      "nome": "João Felipe Caldeira",
+      "cpf": "869.037.145-10",
+      "email": "emachado@example.com",
+      "endereco": "Rua de Rezende, 6, Dom Bosco, 31527375 Montenegro / MG",
+      "data_cadastro": "2025-04-15"
+    },
+    {
+      "id_cliente": "a83b867a-11ed-41ec-8e9c-0d538a5f3aeb",
+      "nome": "Larissa Barros",
+      "cpf": "703.598.416-00",
+      "email": "gaelmendonca@example.net",
+      "endereco": "Aeroporto de Pastor, 300, Campo Alegre, 46157-868 Nogueira / RS",
+      "data_cadastro": "2024-04-23"
+    },
+    {
+      "id_cliente": "c824e835-e27a-4cf9-a0bd-f17762c5c6b3",
+      "nome": "Valentina Montenegro",
+      "cpf": "685.710.942-76",
+      "email": "davi-lucas21@example.org",
+      "endereco": "Lago de Moraes, 34, Fazendinha, 20485-318 Pinto Grande / MG",
+      "data_cadastro": "2024-03-22"
+    },
+    {
+      "id_cliente": "9b57a5f7-4628-4271-8975-41fd2b601183",
+      "nome": "Asafe Pimenta",
+      "cpf": "830.651.974-48",
+      "email": "abreusamuel@example.org",
+      "endereco": "Viela Sabrina Brito, 76, Nova Cintra, 59423-867 Cassiano / RS",
+      "data_cadastro": "2026-01-26"
+    },
+    {
+      "id_cliente": "1997b05a-bb4f-4750-807f-b51559a23179",
+      "nome": "Srta. Luara Guerra",
+      "cpf": "625.194.873-64",
+      "email": "abreujoaquim@example.com",
+      "endereco": "Ladeira Nogueira, 66, Vila Puc, 71170772 da Luz dos Dourados / DF",
+      "data_cadastro": "2024-11-12"
+    },
+    {
+      "id_cliente": "a7fcfdca-a6ea-4d6e-a5e9-8f06b0ef19a9",
+      "nome": "Ravi da Cunha",
+      "cpf": "607.853.249-92",
+      "email": "vianadavi-lucas@example.net",
+      "endereco": "Vale Rezende, Cidade Nova, 84518470 Andrade do Campo / MT",
+      "data_cadastro": "2025-08-15"
+    },
+    {
+      "id_cliente": "da067b2d-32d5-4e58-8f68-63c379bed094",
+      "nome": "Ana Luiza Araújo",
+      "cpf": "456.037.892-47",
+      "email": "rochamaria-eduarda@example.com",
+      "endereco": "Trecho Mendes, 72, Nova Esperança, 78274-833 Silveira / PE",
+      "data_cadastro": "2025-12-07"
+    },
+    {
+      "id_cliente": "7f9f395d-ab7c-4571-af92-88fd27e97eaf",
+      "nome": "Yago Almeida",
+      "cpf": "938.512.764-00",
+      "email": "nicolasteixeira@example.com",
+      "endereco": "Quadra Gael Henrique Rios, 73, Independência, 74443830 Sá / AM",
+      "data_cadastro": "2025-11-29"
+    },
+    {
+      "id_cliente": "6c551006-577a-45f9-bcba-a6d2cdc4785b",
+      "nome": "Vitor Hugo Jesus",
+      "cpf": "517.830.629-59",
+      "email": "hadassa80@example.com",
+      "endereco": "Morro de Costa, 2, Vila Das Oliveiras, 84994-251 Barros da Praia / MS",
+      "data_cadastro": "2024-06-17"
+    },
+    {
+      "id_cliente": "c39e0b83-d347-43cc-9db5-aa0e3172de88",
+      "nome": "Maria Julia Lopes",
+      "cpf": "769.182.435-19",
+      "email": "barbara62@example.net",
+      "endereco": "Travessa de da Mata, 9, Alpes, 80227844 Lopes de Leão / MT",
+      "data_cadastro": "2024-06-30"
+    },
+    {
+      "id_cliente": "5a148460-321b-4346-aa20-afe42620aa22",
+      "nome": "Léo Cirino",
+      "cpf": "025.369.478-74",
+      "email": "iferreira@example.org",
+      "endereco": "Trevo de Aparecida, 478, Céu Azul, 67258-699 Pacheco / AM",
+      "data_cadastro": "2026-01-15"
+    },
+    {
+      "id_cliente": "038d00b6-4f64-4bb8-8aee-ca172aff8afc",
+      "nome": "Renan Gomes",
+      "cpf": "861.305.297-59",
+      "email": "arthur-gabrielmelo@example.net",
+      "endereco": "Distrito de Rodrigues, 14, Vila Madre Gertrudes 3ª Seção, 74170-606 Costela / BA",
+      "data_cadastro": "2025-01-10"
+    },
+    {
+      "id_cliente": "d8803647-040f-4589-84f1-589e7d9d068e",
+      "nome": "Isabella Cirino",
+      "cpf": "836.150.479-66",
+      "email": "gabriela40@example.org",
+      "endereco": "Praia Giovanna Martins, Ipiranga, 41001-316 Campos / PE",
+      "data_cadastro": "2025-01-19"
+    },
+    {
+      "id_cliente": "71440f50-32b1-4071-8c4e-4b4a864e48cd",
+      "nome": "Luiz Miguel Gomes",
+      "cpf": "527.341.896-82",
+      "email": "olivia29@example.com",
+      "endereco": "Quadra de Aparecida, 39, Ademar Maldonado, 92375-785 Carvalho / AM",
+      "data_cadastro": "2024-07-23"
+    },
+    {
+      "id_cliente": "263f5294-5849-4bfd-a92e-5a4eef5b765f",
+      "nome": "Bernardo Leão",
+      "cpf": "503.871.642-35",
+      "email": "camilaandrade@example.net",
+      "endereco": "Loteamento de Silveira, 26, Barão Homem De Melo 3ª Seção, 56380-677 Barros / MT",
+      "data_cadastro": "2025-01-24"
+    },
+    {
+      "id_cliente": "b7b4f1e8-2066-4e76-b556-84c2fe377521",
+      "nome": "Alana Brito",
+      "cpf": "715.243.069-16",
+      "email": "crios@example.org",
+      "endereco": "Sítio Aurora Vargas, 34, João Pinheiro, 84013822 Rodrigues de Minas / MT",
+      "data_cadastro": "2024-07-14"
+    },
+    {
+      "id_cliente": "6ceeef07-6b1f-488e-82cb-c9328b414b16",
+      "nome": "Dra. Olívia Cavalcante",
+      "cpf": "374.296.085-74",
+      "email": "fariascaleb@example.org",
+      "endereco": "Via da Paz, 61, Eymard, 72096-339 Barros do Oeste / AC",
+      "data_cadastro": "2025-08-24"
+    },
+    {
+      "id_cliente": "faeb1262-5284-4e1e-a841-7e7495993494",
+      "nome": "José Pedro Araújo",
+      "cpf": "805.376.129-12",
+      "email": "pviana@example.com",
+      "endereco": "Praia Maria Fernanda Gomes, 826, Conjunto Jardim Filadélfia, 58078-732 Teixeira do Norte / SE",
+      "data_cadastro": "2025-04-22"
+    },
+    {
+      "id_cliente": "4a4d4b4a-e75d-4ba7-8aad-1d5c9a658787",
+      "nome": "Zoe Mendes",
+      "cpf": "286.370.495-83",
+      "email": "gabrielly39@example.com",
+      "endereco": "Vale de Casa Grande, 29, Novo Das Industrias, 73752-505 Lima / BA",
+      "data_cadastro": "2024-06-11"
+    },
+    {
+      "id_cliente": "8427994f-430c-4148-8421-db4961ea8e63",
+      "nome": "Dr. Igor da Rocha",
+      "cpf": "701.543.928-04",
+      "email": "pirescarolina@example.net",
+      "endereco": "Chácara Castro, 39, Vila Satélite, 20124666 Moura de Moreira / CE",
+      "data_cadastro": "2025-08-11"
+    },
+    {
+      "id_cliente": "1cb2e5e6-7eb1-4e75-838e-f61c27ab4099",
+      "nome": "Luiz Fernando Cavalcante",
+      "cpf": "270.358.694-92",
+      "email": "alexandreguerra@example.com",
+      "endereco": "Alameda de Cunha, 874, Novo Tupi, 97629-444 Vargas de Machado / AC",
+      "data_cadastro": "2026-03-15"
+    },
+    {
+      "id_cliente": "2133356d-4fd3-4d59-8212-5ec2b80fa173",
+      "nome": "Ana Sophia da Luz",
+      "cpf": "830.529.176-68",
+      "email": "mourazoe@example.org",
+      "endereco": "Conjunto da Rosa, 6, Novo São Lucas, 62935135 da Conceição Grande / GO",
+      "data_cadastro": "2024-11-21"
+    },
+    {
+      "id_cliente": "5e37b992-2a19-4845-95b0-5134167b3b80",
+      "nome": "Diogo Cirino",
+      "cpf": "195.324.870-50",
+      "email": "dgoncalves@example.net",
+      "endereco": "Travessa Antony Vasconcelos, 75, Itapoa, 48438-510 Azevedo / RS",
+      "data_cadastro": "2024-08-22"
+    },
+    {
+      "id_cliente": "ec0edb42-03dd-42cf-8aad-496f5c3935c6",
+      "nome": "Enrico Camargo",
+      "cpf": "516.430.278-08",
+      "email": "pintoelisa@example.com",
+      "endereco": "Residencial Sampaio, 6, Flavio De Oliveira, 84580-809 Marques / AM",
+      "data_cadastro": "2025-01-14"
+    },
+    {
+      "id_cliente": "8e7e3fe5-8cc2-4d01-b912-253c0021fcdb",
+      "nome": "Dra. Zoe Vargas",
+      "cpf": "342.796.108-78",
+      "email": "maysacampos@example.com",
+      "endereco": "Conjunto de Rezende, 14, Oeste, 43194808 Silva / AL",
+      "data_cadastro": "2024-10-23"
+    },
+    {
+      "id_cliente": "789bec16-9f5d-4548-b63c-93f5ba380255",
+      "nome": "Larissa Rezende",
+      "cpf": "261.704.539-07",
+      "email": "leviporto@example.com",
+      "endereco": "Núcleo Oliveira, 2, Conjunto Jatoba, 09623390 da Rocha / RS",
+      "data_cadastro": "2025-08-17"
+    },
+    {
+      "id_cliente": "8f0efe2d-d39e-4af3-918b-dbc62945a8c3",
+      "nome": "Luiz Miguel Peixoto",
+      "cpf": "304.791.625-06",
+      "email": "marianecorreia@example.org",
+      "endereco": "Campo de Monteiro, 79, Manacas, 46873-744 Barros da Mata / TO",
+      "data_cadastro": "2025-12-02"
+    },
+    {
+      "id_cliente": "eb1a84e3-993d-4988-b338-f66a43d8af9a",
+      "nome": "Gabriela Abreu",
+      "cpf": "894.012.376-03",
+      "email": "arthur-gabrielcavalcanti@example.com",
+      "endereco": "Campo de Duarte, Beija Flor, 72063261 Campos / CE",
+      "data_cadastro": "2025-06-19"
+    },
+    {
+      "id_cliente": "b8dcef22-0ded-47e4-8843-87a03f66ccd4",
+      "nome": "Vitor Hugo Souza",
+      "cpf": "179.634.502-43",
+      "email": "barrosjoao-lucas@example.com",
+      "endereco": "Praia Elisa Rodrigues, Tres Marias, 86292452 Moraes / AL",
+      "data_cadastro": "2024-06-18"
+    },
+    {
+      "id_cliente": "9de74e51-f9b0-4dee-85b5-78007ab2e59d",
+      "nome": "Sr. Leonardo Mendes",
+      "cpf": "047.692.135-06",
+      "email": "stella36@example.org",
+      "endereco": "Avenida de Ramos, 794, Das Industrias I, 15155070 Araújo / MG",
+      "data_cadastro": "2024-04-24"
+    },
+    {
+      "id_cliente": "2e81d277-958d-4735-bca3-38aa7a943354",
+      "nome": "Raquel Pereira",
+      "cpf": "536.721.980-21",
+      "email": "das-nevesgabriela@example.org",
+      "endereco": "Esplanada Bruna Duarte, 29, Pirineus, 86557130 Nogueira Grande / PE",
+      "data_cadastro": "2024-11-10"
+    },
+    {
+      "id_cliente": "af7308f3-ab3d-40ef-8a11-cbff8df1033f",
+      "nome": "Luiz Felipe da Costa",
+      "cpf": "298.657.403-38",
+      "email": "garciadiogo@example.com",
+      "endereco": "Ladeira Eloá Borges, 82, Vila Da Paz, 68144-565 Andrade / TO",
+      "data_cadastro": "2026-01-10"
+    },
+    {
+      "id_cliente": "9ac4fb88-e459-468f-966a-1eb8d6d9e98f",
+      "nome": "Dra. Marcela Caldeira",
+      "cpf": "375.024.698-00",
+      "email": "camposyan@example.org",
+      "endereco": "Favela de Pires, 28, Vila Santo Antônio, 38026-138 Sampaio da Mata / PB",
+      "data_cadastro": "2025-05-17"
+    },
+    {
+      "id_cliente": "3c75f6cb-4be9-4e88-b3bc-492d0716a6a2",
+      "nome": "Henrique Caldeira",
+      "cpf": "364.927.801-40",
+      "email": "kvasconcelos@example.com",
+      "endereco": "Praia Isaque Costa, 524, Canaa, 87705-927 da Costa / RS",
+      "data_cadastro": "2024-08-09"
+    },
+    {
+      "id_cliente": "3ce42e0b-8b92-458a-9075-a964ea98a59b",
+      "nome": "Benjamim Moraes",
+      "cpf": "289.634.015-70",
+      "email": "eborges@example.org",
+      "endereco": "Campo Cirino, Morro Dos Macacos, 80962793 Farias / RO",
+      "data_cadastro": "2025-10-08"
+    },
+    {
+      "id_cliente": "133f7c99-2d67-4a3f-9c19-acabb063f4af",
+      "nome": "Henry Novais",
+      "cpf": "650.319.428-51",
+      "email": "rafaela24@example.org",
+      "endereco": "Residencial de Ribeiro, 35, Concórdia, 46695-057 Cavalcante / PI",
+      "data_cadastro": "2025-06-13"
+    },
+    {
+      "id_cliente": "b1d651e7-515e-4003-a2e5-2c67c258fafe",
+      "nome": "Otto Pacheco",
+      "cpf": "671.492.538-73",
+      "email": "dda-conceicao@example.net",
+      "endereco": "Rua Pastor, 75, Vila Santa Monica 2ª Seção, 70820176 Cassiano / TO",
+      "data_cadastro": "2024-12-13"
+    },
+    {
+      "id_cliente": "79996124-ff05-471c-9d14-093e18bfab9b",
+      "nome": "Srta. Maria Clara Farias",
+      "cpf": "758.942.016-67",
+      "email": "isis90@example.net",
+      "endereco": "Trecho de Lima, 34, Castanheira, 09434-945 Marques de Moura / SC",
+      "data_cadastro": "2024-10-22"
+    },
+    {
+      "id_cliente": "9020aecd-aa7f-4846-8ab7-015a417b4363",
+      "nome": "Sra. Lorena Marques",
+      "cpf": "349.850.726-56",
+      "email": "rodrigo70@example.com",
+      "endereco": "Lagoa Vitória da Mata, 3, Mirante, 31497588 da Mota Verde / PB",
+      "data_cadastro": "2024-08-22"
+    },
+    {
+      "id_cliente": "09b668ee-f2bb-4067-b831-c4a91c5e0663",
+      "nome": "Maria Liz Casa Grande",
+      "cpf": "280.639.574-74",
+      "email": "vargaspedro@example.com",
+      "endereco": "Viela de Montenegro, 73, Taquaril, 78500-566 Barbosa de Costa / SP",
+      "data_cadastro": "2024-07-22"
+    },
+    {
+      "id_cliente": "1831f98f-b9fe-4062-ac73-89124c2986bd",
+      "nome": "Sr. Davi Miguel Ribeiro",
+      "cpf": "597.601.428-30",
+      "email": "isabelly15@example.com",
+      "endereco": "Colônia de da Conceição, 77, Zilah Sposito, 09700034 Azevedo / AP",
+      "data_cadastro": "2025-08-01"
+    },
+    {
+      "id_cliente": "55d0c4cc-8772-4da4-8ace-33d849491fe3",
+      "nome": "Sra. Alice Alves",
+      "cpf": "731.984.205-04",
+      "email": "juan65@example.net",
+      "endereco": "Loteamento de Pimenta, Aguas Claras, 94378-266 Fogaça do Norte / RR",
+      "data_cadastro": "2026-03-16"
+    },
+    {
+      "id_cliente": "47dda040-6a18-4700-98a5-ccb2f3614b6a",
+      "nome": "Luísa Araújo",
+      "cpf": "734.281.659-00",
+      "email": "rrodrigues@example.net",
+      "endereco": "Quadra Rezende, 99, Itapoa, 29702531 Sales de Nunes / SC",
+      "data_cadastro": "2024-10-22"
+    },
+    {
+      "id_cliente": "0b9630f5-6551-4ccb-bfaa-2436e4478fb6",
+      "nome": "Oliver Alves",
+      "cpf": "189.472.356-28",
+      "email": "maria-alice05@example.com",
+      "endereco": "Trevo Murilo Souza, 549, Nova America, 80206-413 Nascimento de Goiás / PA",
+      "data_cadastro": "2024-10-21"
+    },
+    {
+      "id_cliente": "de9cb286-2c8a-4afe-b9a9-965d8c76fe17",
+      "nome": "Bento Aparecida",
+      "cpf": "530.269.187-68",
+      "email": "erick27@example.org",
+      "endereco": "Estação Albuquerque, 97, Sport Club, 61922-708 Ramos / AL",
+      "data_cadastro": "2025-07-18"
+    },
+    {
+      "id_cliente": "72e8790d-253d-4441-8eb8-3d29a0b26ec3",
+      "nome": "Lara Silveira",
+      "cpf": "142.368.079-04",
+      "email": "azevedodavi-lucas@example.net",
+      "endereco": "Viela de Ferreira, 58, Vila São Gabriel Jacui, 65610-929 Leão / MG",
+      "data_cadastro": "2024-04-06"
+    },
+    {
+      "id_cliente": "892fbfa1-8ecb-4e05-a50e-9f470bc0e3c8",
+      "nome": "Agatha Sales",
+      "cpf": "186.245.307-17",
+      "email": "cunhaigor@example.com",
+      "endereco": "Fazenda Heloísa Rios, 989, Nova America, 61107936 Pires Alegre / PI",
+      "data_cadastro": "2025-03-07"
+    },
+    {
+      "id_cliente": "f10fca64-25f7-404a-bbae-bac2bca42a64",
+      "nome": "Emanuella Barbosa",
+      "cpf": "590.436.218-89",
+      "email": "lucca62@example.net",
+      "endereco": "Praia Teixeira, 89, Cruzeiro, 90787605 Rios de Moura / SE",
+      "data_cadastro": "2025-01-31"
+    },
+    {
+      "id_cliente": "c9e4a0d7-2162-4a0a-b9f7-1b4bd44abb0f",
+      "nome": "Alice da Costa",
+      "cpf": "158.036.974-00",
+      "email": "emillyda-luz@example.org",
+      "endereco": "Colônia de Jesus, 585, Nova Floresta, 94524-070 Mendes / BA",
+      "data_cadastro": "2024-04-28"
+    },
+    {
+      "id_cliente": "f8e0aef5-71b4-43c5-9255-b14082e411fd",
+      "nome": "Alexandre Campos",
+      "cpf": "784.601.253-35",
+      "email": "maria-julia04@example.com",
+      "endereco": "Sítio Enrico Fonseca, 190, Flamengo, 08253-913 Novais / TO",
+      "data_cadastro": "2025-08-16"
+    },
+    {
+      "id_cliente": "5016b6df-956c-4ca8-8aaa-b0305d4c3507",
+      "nome": "Isabel Rios",
+      "cpf": "085.271.694-01",
+      "email": "isabellyrodrigues@example.net",
+      "endereco": "Lago Alves, 648, Jaqueline, 75449-664 Campos / SP",
+      "data_cadastro": "2025-08-25"
+    },
+    {
+      "id_cliente": "5d6331ff-e8e4-47b1-af3a-cf8f9cb9deb2",
+      "nome": "Dra. Ana Beatriz Gonçalves",
+      "cpf": "431.729.850-32",
+      "email": "ida-cruz@example.org",
+      "endereco": "Esplanada Correia, 318, Vila Santa Rosa, 62304-663 Peixoto de Alves / SC",
+      "data_cadastro": "2026-01-31"
+    },
+    {
+      "id_cliente": "5410c3d2-cabe-4a33-aac8-a95c415439f5",
+      "nome": "Bryan Nascimento",
+      "cpf": "364.750.218-90",
+      "email": "gabrielmendes@example.net",
+      "endereco": "Conjunto de Castro, 905, Belmonte, 35371-845 Fonseca / MA",
+      "data_cadastro": "2024-10-12"
+    },
+    {
+      "id_cliente": "98c50278-99d0-4df1-aca8-d60bfd2886d9",
+      "nome": "Beatriz Ferreira",
+      "cpf": "306.254.971-80",
+      "email": "pmachado@example.com",
+      "endereco": "Sítio Maria da Cruz, 31, Mala E Cuia, 00899555 Novaes / RO",
+      "data_cadastro": "2024-09-06"
+    },
+    {
+      "id_cliente": "85f26883-9fce-4f47-b041-1df336a6dd64",
+      "nome": "Henry Martins",
+      "cpf": "289.710.345-05",
+      "email": "da-luzmaya@example.com",
+      "endereco": "Residencial de Cavalcanti, 812, Serra Do Curral, 16756-958 Moraes / AC",
+      "data_cadastro": "2025-11-04"
+    },
+    {
+      "id_cliente": "f938fa2e-05f7-469f-9b87-413a042b3599",
+      "nome": "Hellena Pacheco",
+      "cpf": "235.864.719-55",
+      "email": "aragaotheo@example.net",
+      "endereco": "Viela Mariah Siqueira, 525, Lagoinha Leblon, 63458-206 Monteiro / SE",
+      "data_cadastro": "2025-09-07"
+    },
+    {
+      "id_cliente": "e27797f4-4e24-4a93-8139-413f254dba59",
+      "nome": "Srta. Clara Novaes",
+      "cpf": "674.159.382-91",
+      "email": "pedro-lucas20@example.net",
+      "endereco": "Estrada Isabella da Mota, 31, Jardim Montanhês, 90566-614 Carvalho / SE",
+      "data_cadastro": "2024-08-12"
+    },
+    {
+      "id_cliente": "b8581425-8733-480c-a38b-6a46d51b7fc5",
+      "nome": "Maria Eduarda da Cunha",
+      "cpf": "530.871.249-23",
+      "email": "oliveirahellena@example.org",
+      "endereco": "Conjunto de Mendonça, 74, Vila Batik, 10261016 Cavalcanti do Oeste / PE",
+      "data_cadastro": "2024-10-24"
+    },
+    {
+      "id_cliente": "9017899c-479d-412f-a845-4dcf502f0863",
+      "nome": "Bernardo Gonçalves",
+      "cpf": "976.312.054-34",
+      "email": "jpinto@example.net",
+      "endereco": "Campo Gael Rios, 39, Conjunto Paulo Vi, 78015981 Alves / TO",
+      "data_cadastro": "2025-11-06"
+    },
+    {
+      "id_cliente": "26486e44-4651-4609-a188-07fbae07c958",
+      "nome": "Eloá Pimenta",
+      "cpf": "812.074.963-40",
+      "email": "pintodaniela@example.org",
+      "endereco": "Rua de da Rocha, Cabana Do Pai Tomás, 76122-213 Gonçalves / RJ",
+      "data_cadastro": "2024-07-29"
+    },
+    {
+      "id_cliente": "de515e54-9d29-4277-aa6d-14a6aed654d8",
+      "nome": "Letícia Mendonça",
+      "cpf": "384.965.120-70",
+      "email": "nathan12@example.net",
+      "endereco": "Lago Ian Sá, 212, Nossa Senhora Aparecida, 46193178 Cavalcanti / PE",
+      "data_cadastro": "2024-06-07"
+    },
+    {
+      "id_cliente": "a25e790f-e2fe-4f4a-93c4-7c70a452134d",
+      "nome": "Rebeca Cavalcanti",
+      "cpf": "102.834.965-33",
+      "email": "jesuslucas-gabriel@example.org",
+      "endereco": "Pátio Gustavo Henrique Correia, 457, Cabana Do Pai Tomás, 24979882 Pires de Fernandes / TO",
+      "data_cadastro": "2024-12-01"
+    },
+    {
+      "id_cliente": "6eabab69-bcf3-460e-95e3-c63178cf4a76",
+      "nome": "Dra. Lorena da Costa",
+      "cpf": "397.605.481-00",
+      "email": "tcassiano@example.net",
+      "endereco": "Recanto de Siqueira, 97, Das Industrias I, 19493-315 Andrade das Flores / SC",
+      "data_cadastro": "2024-10-23"
+    },
+    {
+      "id_cliente": "ab58495f-5a1a-4730-9263-7990ca2247f0",
+      "nome": "Rafael Andrade",
+      "cpf": "549.271.068-02",
+      "email": "thalesmarques@example.org",
+      "endereco": "Estrada Maria Luísa Cardoso, 45, Santo Antônio, 94194-241 Mendonça / SE",
+      "data_cadastro": "2025-08-10"
+    },
+    {
+      "id_cliente": "0fb04e87-0e89-45c6-9380-944318dd011c",
+      "nome": "Maria Fernanda Viana",
+      "cpf": "649.015.873-66",
+      "email": "gomespedro-miguel@example.net",
+      "endereco": "Chácara da Costa, 154, Cônego Pinheiro 1ª Seção, 05964160 Farias / SE",
+      "data_cadastro": "2024-04-30"
+    },
+    {
+      "id_cliente": "caa4a4f8-0745-49cd-8513-2681ef87bcff",
+      "nome": "Sr. Rael Nunes",
+      "cpf": "597.836.140-10",
+      "email": "sampaiojoao-pedro@example.com",
+      "endereco": "Vale de da Cunha, 40, Piraja, 17552254 Souza / MT",
+      "data_cadastro": "2024-05-18"
+    },
+    {
+      "id_cliente": "94d79139-9a9a-4a27-87af-f3c2de716c87",
+      "nome": "Srta. Sabrina Vargas",
+      "cpf": "964.230.758-83",
+      "email": "brayan02@example.org",
+      "endereco": "Estação Ferreira, 20, Esplanada, 19971-687 Rocha / RO",
+      "data_cadastro": "2024-04-08"
+    },
+    {
+      "id_cliente": "6ecade29-e7d7-4c82-989c-6ccfb91d0ea4",
+      "nome": "Yasmin Campos",
+      "cpf": "285.639.710-77",
+      "email": "esther10@example.com",
+      "endereco": "Lagoa Peixoto, 59, Aparecida 7ª Seção, 12903373 Santos / PR",
+      "data_cadastro": "2024-07-20"
+    },
+    {
+      "id_cliente": "00a75593-1c95-4aaa-8c37-b149816ffea5",
+      "nome": "Isabella Melo",
+      "cpf": "168.329.507-21",
+      "email": "luna39@example.com",
+      "endereco": "Colônia de Rodrigues, 16, Acaiaca, 74141-733 Pimenta / MT",
+      "data_cadastro": "2024-09-25"
+    },
+    {
+      "id_cliente": "5a7c1c81-e561-4ab1-b13b-e383f80c6076",
+      "nome": "Mathias Viana",
+      "cpf": "561.029.834-24",
+      "email": "vieirathales@example.com",
+      "endereco": "Sítio José Pedro Lima, 15, Barro Preto, 67254-131 Fogaça Alegre / PE",
+      "data_cadastro": "2025-10-28"
+    },
+    {
+      "id_cliente": "4fbf7098-619b-40f2-a175-b1c0bf0ea7dd",
+      "nome": "Manuela Silveira",
+      "cpf": "618.759.203-40",
+      "email": "sda-cruz@example.org",
+      "endereco": "Chácara de Vasconcelos, 4, Conjunto Califórnia Ii, 20736-358 Caldeira / DF",
+      "data_cadastro": "2025-12-18"
+    },
+    {
+      "id_cliente": "9c7cbd01-a699-4c09-a05c-18b4cda18ab8",
+      "nome": "Srta. Heloísa Rezende",
+      "cpf": "978.456.023-29",
+      "email": "ribeirolevi@example.net",
+      "endereco": "Residencial Zoe Correia, 88, Graça, 56371646 Câmara / MG",
+      "data_cadastro": "2025-01-01"
+    },
+    {
+      "id_cliente": "095c0940-a679-4847-892b-450367d6d8a5",
+      "nome": "Bruno Martins",
+      "cpf": "810.354.276-80",
+      "email": "claramonteiro@example.net",
+      "endereco": "Parque de Cavalcanti, 41, Santa Monica, 06404-306 Pinto da Mata / SE",
+      "data_cadastro": "2026-02-08"
+    },
+    {
+      "id_cliente": "938ba96b-13dd-4f9f-82c8-03b3e07b8561",
+      "nome": "Léo Sá",
+      "cpf": "438.270.196-13",
+      "email": "pfogaca@example.com",
+      "endereco": "Favela Marcela Mendonça, 22, Serra Verde, 87529501 Viana / AL",
+      "data_cadastro": "2024-08-30"
+    },
+    {
+      "id_cliente": "bd10ab06-8855-4119-a1a4-d10558fc7635",
+      "nome": "Dom Oliveira",
+      "cpf": "514.903.286-70",
+      "email": "benjaminnogueira@example.com",
+      "endereco": "Feira Yuri Silveira, 82, Petropolis, 88927-178 Cassiano / PR",
+      "data_cadastro": "2025-08-29"
+    },
+    {
+      "id_cliente": "496e5cea-c49a-4abd-946e-73d6628e3dba",
+      "nome": "Lunna Freitas",
+      "cpf": "942.037.861-69",
+      "email": "nramos@example.org",
+      "endereco": "Aeroporto Clara Casa Grande, São Vicente, 69247120 Cirino Verde / DF",
+      "data_cadastro": "2024-11-25"
+    },
+    {
+      "id_cliente": "6705e7e0-78d0-440c-81ed-223c3ddb79d5",
+      "nome": "Antony Macedo",
+      "cpf": "547.098.162-20",
+      "email": "dguerra@example.com",
+      "endereco": "Largo Maysa Martins, Coração Eucarístico, 58873856 Moraes / MA",
+      "data_cadastro": "2025-08-09"
+    },
+    {
+      "id_cliente": "4853eaa2-59ca-4bb7-b524-4764c6277086",
+      "nome": "Antônio Novaes",
+      "cpf": "938.524.716-64",
+      "email": "ramosana-cecilia@example.org",
+      "endereco": "Sítio de Borges, 94, Vila Jardim Montanhes, 25554-307 Fogaça de Vasconcelos / AP",
+      "data_cadastro": "2025-10-15"
+    },
+    {
+      "id_cliente": "661f4cdc-5636-46c4-bc32-a95e9455e4b9",
+      "nome": "Vinicius Silveira",
+      "cpf": "380.514.972-79",
+      "email": "manuellaalbuquerque@example.net",
+      "endereco": "Vila Cirino, 15, Vila Nova Gameleira 3ª Seção, 32907875 Castro / PB",
+      "data_cadastro": "2025-01-18"
+    },
+    {
+      "id_cliente": "a50fb1c5-1568-4bc1-97f0-f5115ddfc27f",
+      "nome": "Ravi Moura",
+      "cpf": "307.519.246-52",
+      "email": "ravi-lucca43@example.net",
+      "endereco": "Núcleo Farias, 87, Vila Atila De Paiva, 85794-547 Barbosa das Flores / PI",
+      "data_cadastro": "2024-04-28"
+    },
+    {
+      "id_cliente": "0b5fb383-31a6-4910-a886-d45cc07e0164",
+      "nome": "Gabriel Peixoto",
+      "cpf": "019.682.543-15",
+      "email": "lorenzo15@example.org",
+      "endereco": "Viaduto Ribeiro, 42, Paraíso, 21378465 da Rosa / TO",
+      "data_cadastro": "2025-12-12"
+    },
+    {
+      "id_cliente": "b1868bb4-8382-46f6-853c-a482c1f51f84",
+      "nome": "João Vitor Jesus",
+      "cpf": "693.410.875-20",
+      "email": "gomesgabriel@example.net",
+      "endereco": "Chácara da Conceição, 84, Estrela, 16092042 Rodrigues / AP",
+      "data_cadastro": "2024-08-13"
+    },
+    {
+      "id_cliente": "25ee7ee7-165c-4512-ac96-71fdc6bad6e4",
+      "nome": "Ísis Santos",
+      "cpf": "047.298.651-11",
+      "email": "maria-julia12@example.org",
+      "endereco": "Conjunto de Mendes, 12, Vitoria Da Conquista, 96753409 Sá da Prata / GO",
+      "data_cadastro": "2025-12-25"
+    },
+    {
+      "id_cliente": "59aa9051-21c1-4e06-841c-f5f845dc5764",
+      "nome": "Noah Lopes",
+      "cpf": "052.871.694-85",
+      "email": "brayan14@example.org",
+      "endereco": "Campo Sá, 530, Pantanal, 52378001 Azevedo de Gonçalves / RS",
+      "data_cadastro": "2024-11-04"
+    },
+    {
+      "id_cliente": "cbdb75c4-e3b4-4f11-89f8-be2f7eeb6c8e",
+      "nome": "Stella Mendonça",
+      "cpf": "684.239.710-31",
+      "email": "milena65@example.net",
+      "endereco": "Avenida Luiz Otávio Cirino, 512, Vila Santa Monica 2ª Seção, 33257-207 da Paz / RN",
+      "data_cadastro": "2025-09-22"
+    },
+    {
+      "id_cliente": "b684503f-d7c1-46ce-ad53-39eb1d008164",
+      "nome": "Pedro Miguel Câmara",
+      "cpf": "418.952.670-30",
+      "email": "rauloliveira@example.com",
+      "endereco": "Área Ana Cecília da Costa, Canaa, 93054-731 Novais / PR",
+      "data_cadastro": "2025-09-15"
+    },
+    {
+      "id_cliente": "fefe8ed3-b077-4e69-bcea-9e634823c850",
+      "nome": "Lunna Ribeiro",
+      "cpf": "420.657.139-25",
+      "email": "raquelandrade@example.net",
+      "endereco": "Chácara de Moura, 5, São Bento, 20836316 Garcia / MT",
+      "data_cadastro": "2024-10-05"
+    },
+    {
+      "id_cliente": "7a25c894-5885-4bb6-8926-084775ef54c7",
+      "nome": "Vitor Gabriel da Paz",
+      "cpf": "423.590.816-24",
+      "email": "cavalcantesofia@example.org",
+      "endereco": "Recanto José Miguel Santos, Liberdade, 84715522 Nogueira Paulista / PE",
+      "data_cadastro": "2024-12-06"
+    },
+    {
+      "id_cliente": "cccd1e7b-0e5a-48e1-b25e-1ecdfda07558",
+      "nome": "Luísa Alves",
+      "cpf": "270.358.964-65",
+      "email": "marcelonovaes@example.net",
+      "endereco": "Loteamento de Leão, 99, Paraíso, 39471-077 Albuquerque Verde / SE",
+      "data_cadastro": "2025-08-09"
+    },
+    {
+      "id_cliente": "6596de65-a424-441b-a301-23071b36259f",
+      "nome": "Alexia Nascimento",
+      "cpf": "241.370.965-70",
+      "email": "gomesana-clara@example.com",
+      "endereco": "Jardim Noah Dias, 89, Urca, 68204892 Marques / PB",
+      "data_cadastro": "2024-12-20"
+    },
+    {
+      "id_cliente": "6d16f184-6930-4670-b3db-05fefc056c0a",
+      "nome": "Mariana Fonseca",
+      "cpf": "027.361.894-69",
+      "email": "milena20@example.net",
+      "endereco": "Vale de Leão, 49, Dom Bosco, 30367214 Barros / MA",
+      "data_cadastro": "2025-12-08"
+    },
+    {
+      "id_cliente": "a8051b80-79b3-49e4-8204-8e9c8a3f8b00",
+      "nome": "Theodoro Farias",
+      "cpf": "450.276.391-80",
+      "email": "isadora63@example.net",
+      "endereco": "Quadra Andrade, 88, São Lucas, 65050111 Caldeira da Serra / AM",
+      "data_cadastro": "2026-01-14"
+    },
+    {
+      "id_cliente": "41331486-03a3-4143-9706-e88b280af8b7",
+      "nome": "Matteo Carvalho",
+      "cpf": "164.378.025-53",
+      "email": "davi-luizferreira@example.com",
+      "endereco": "Favela de Borges, 9, Delta, 05842753 da Mota / MS",
+      "data_cadastro": "2025-12-07"
+    },
+    {
+      "id_cliente": "39984cbb-f370-4215-a29f-0f252d4349a3",
+      "nome": "Srta. Ana Cecília Campos",
+      "cpf": "874.612.390-31",
+      "email": "dmoraes@example.org",
+      "endereco": "Núcleo Teixeira, 60, Mala E Cuia, 05169-029 Siqueira / MG",
+      "data_cadastro": "2024-12-18"
+    },
+    {
+      "id_cliente": "afda60cc-16a0-434b-aad9-ade335b6a351",
+      "nome": "Davi Lucca da Mota",
+      "cpf": "203.159.478-88",
+      "email": "dfonseca@example.org",
+      "endereco": "Ladeira Luiza Souza, 5, Jatobá, 35103456 das Neves / RJ",
+      "data_cadastro": "2025-11-08"
+    },
+    {
+      "id_cliente": "bc956c9f-b902-4400-a923-10b78a282fb7",
+      "nome": "Cauê Silveira",
+      "cpf": "562.194.703-70",
+      "email": "benicio87@example.net",
+      "endereco": "Fazenda de da Paz, 86, Caiçaras, 46285-323 Macedo do Sul / PA",
+      "data_cadastro": "2026-01-14"
+    },
+    {
+      "id_cliente": "4415ec29-346b-4a0b-9a40-29b009dc1c8c",
+      "nome": "Leandro Pinto",
+      "cpf": "893.506.247-29",
+      "email": "ymoraes@example.org",
+      "endereco": "Vale Casa Grande, 28, Lagoa, 54376062 Gonçalves do Norte / RO",
+      "data_cadastro": "2025-04-29"
+    },
+    {
+      "id_cliente": "34f94ba1-9e11-40cb-8dfa-a9052efb584f",
+      "nome": "Maria Melo",
+      "cpf": "391.807.625-30",
+      "email": "santosvalentina@example.com",
+      "endereco": "Trevo de da Luz, 1, São Lucas, 78302-899 Santos do Campo / MS",
+      "data_cadastro": "2026-02-14"
+    },
+    {
+      "id_cliente": "f072b3e4-fb19-4112-9b05-ea86d0c0d9cb",
+      "nome": "João Vitor da Rosa",
+      "cpf": "183.957.206-02",
+      "email": "zcarvalho@example.com",
+      "endereco": "Residencial Julia Souza, Vila Madre Gertrudes 4ª Seção, 41830-608 Barros de Minas / SP",
+      "data_cadastro": "2026-01-06"
+    },
+    {
+      "id_cliente": "c4f783a9-1fb9-44b1-a5d2-e5941037d83f",
+      "nome": "Davi Lucca Montenegro",
+      "cpf": "053.194.627-43",
+      "email": "psantos@example.net",
+      "endereco": "Trecho Souza, 19, Barro Preto, 27497-372 Azevedo / AM",
+      "data_cadastro": "2025-07-02"
+    },
+    {
+      "id_cliente": "2714c336-a7c0-4082-9d6d-0c43579a1960",
+      "nome": "Amanda Alves",
+      "cpf": "571.349.802-60",
+      "email": "clarada-rocha@example.com",
+      "endereco": "Ladeira de Cavalcante, 65, João Paulo Ii, 14662925 da Luz da Praia / MA",
+      "data_cadastro": "2025-10-25"
+    },
+    {
+      "id_cliente": "f699afef-f1a6-4a24-9142-299ef9121d7b",
+      "nome": "Maria Liz Freitas",
+      "cpf": "410.239.586-51",
+      "email": "sampaiosophia@example.com",
+      "endereco": "Morro Bárbara Barbosa, 1, Jardinópolis, 22216-458 Fernandes Verde / PB",
+      "data_cadastro": "2024-09-05"
+    },
+    {
+      "id_cliente": "676feafd-50d3-49f8-b3a3-0b62e313e944",
+      "nome": "Sr. Ravi Pinto",
+      "cpf": "753.086.429-74",
+      "email": "davi-lucas67@example.net",
+      "endereco": "Colônia de Montenegro, 501, Conjunto Lagoa, 90229-368 Cassiano Paulista / TO",
+      "data_cadastro": "2024-10-03"
+    },
+    {
+      "id_cliente": "1be93284-a19a-4730-9110-c2e2d605a32a",
+      "nome": "Sara Ramos",
+      "cpf": "914.538.260-33",
+      "email": "maria-laura20@example.org",
+      "endereco": "Favela Teixeira, 10, Planalto, 89544-291 Brito Alegre / SE",
+      "data_cadastro": "2025-03-23"
+    },
+    {
+      "id_cliente": "912beaf8-9e09-4a08-84b7-eb99da8cf46c",
+      "nome": "Matteo Fonseca",
+      "cpf": "895.263.741-00",
+      "email": "diaseduarda@example.org",
+      "endereco": "Sítio de Jesus, 2, Dom Bosco, 71470969 Moreira das Flores / SE",
+      "data_cadastro": "2025-07-07"
+    },
+    {
+      "id_cliente": "36547497-7101-4ffb-9127-61d35c280c73",
+      "nome": "Juliana Garcia",
+      "cpf": "015.384.792-14",
+      "email": "marianeporto@example.net",
+      "endereco": "Lagoa Moreira, 14, Vila Santa Monica 1ª Seção, 94643-677 da Luz de Cavalcante / SC",
+      "data_cadastro": "2025-09-18"
+    },
+    {
+      "id_cliente": "3bcff5db-0f5c-4326-a1cd-0346506df143",
+      "nome": "Raquel Rocha",
+      "cpf": "049.721.658-20",
+      "email": "elisa14@example.net",
+      "endereco": "Travessa Lima, 52, Conjunto Paulo Vi, 57606-419 Costela / PR",
+      "data_cadastro": "2024-10-31"
+    },
+    {
+      "id_cliente": "854b3ee8-89fc-4072-b032-110e968f053f",
+      "nome": "Luiz Gustavo Albuquerque",
+      "cpf": "219.574.368-91",
+      "email": "riosrodrigo@example.net",
+      "endereco": "Quadra de Campos, 72, Heliopolis, 27102911 Correia das Flores / PA",
+      "data_cadastro": "2024-11-19"
+    },
+    {
+      "id_cliente": "7eda8497-b93d-4244-af64-923f04a68eac",
+      "nome": "Davi Luiz Almeida",
+      "cpf": "826.791.340-87",
+      "email": "zcampos@example.net",
+      "endereco": "Via Vieira, 48, Vila Independencia 1ª Seção, 99499-493 Ramos / RJ",
+      "data_cadastro": "2025-09-16"
+    },
+    {
+      "id_cliente": "06261068-7aaf-4f4f-9070-1a32524e2223",
+      "nome": "Benjamin Aparecida",
+      "cpf": "793.105.648-57",
+      "email": "maria-vitoria64@example.net",
+      "endereco": "Campo Castro, Itatiaia, 25933489 Costa do Amparo / RN",
+      "data_cadastro": "2025-05-03"
+    },
+    {
+      "id_cliente": "f17bb096-19cb-4b2f-8ea0-94c5068dc4dd",
+      "nome": "Ana da Costa",
+      "cpf": "945.602.173-43",
+      "email": "smoraes@example.com",
+      "endereco": "Fazenda de Novaes, Santa Cruz, 83547-973 Pacheco / CE",
+      "data_cadastro": "2024-06-27"
+    },
+    {
+      "id_cliente": "06d7d336-1efa-4e15-ab88-29833981545b",
+      "nome": "Miguel Silveira",
+      "cpf": "359.870.462-38",
+      "email": "emilly81@example.org",
+      "endereco": "Área das Neves, 624, Marçola, 89328-532 Andrade / DF",
+      "data_cadastro": "2025-03-27"
+    },
+    {
+      "id_cliente": "1eeed5c4-66d1-4fe9-82ed-6e223e75a97a",
+      "nome": "Luiz Gustavo Pastor",
+      "cpf": "289.306.745-00",
+      "email": "aparecidasophia@example.net",
+      "endereco": "Parque Costela, 146, Vila Madre Gertrudes 1ª Seção, 66660902 Ramos de Abreu / BA",
+      "data_cadastro": "2025-07-06"
+    },
+    {
+      "id_cliente": "70d6f5e0-b316-4054-b960-842f44bbff73",
+      "nome": "Cecília Vasconcelos",
+      "cpf": "980.751.642-02",
+      "email": "ifonseca@example.net",
+      "endereco": "Vereda Gael Henrique Silva, Conjunto Santa Maria, 37995530 Dias / MA",
+      "data_cadastro": "2024-06-20"
+    },
+    {
+      "id_cliente": "d3204d43-f01b-48d7-a7ea-1535433b2d4d",
+      "nome": "Renan Barros",
+      "cpf": "930.451.678-10",
+      "email": "yanandrade@example.org",
+      "endereco": "Estação Nascimento, 3, Mangabeiras, 82570468 Rios da Mata / PA",
+      "data_cadastro": "2024-07-28"
+    },
+    {
+      "id_cliente": "f260204a-d6e0-4150-bdb4-13c2f2ff402e",
+      "nome": "Sra. Antonella Guerra",
+      "cpf": "253.714.609-34",
+      "email": "rodrigo82@example.com",
+      "endereco": "Favela Stella Rodrigues, 72, Jardim América, 20558-588 Marques / ES",
+      "data_cadastro": "2024-06-27"
+    },
+    {
+      "id_cliente": "620dd745-d13b-452e-8870-f2ee000ac1fd",
+      "nome": "Maria Alice Costa",
+      "cpf": "465.083.729-47",
+      "email": "fogacasara@example.org",
+      "endereco": "Pátio de Silva, 49, Cidade Jardim, 00421-319 Peixoto / RO",
+      "data_cadastro": "2024-04-30"
+    },
+    {
+      "id_cliente": "248518c4-f1e2-4be5-8072-014841068a33",
+      "nome": "Dra. Ana Beatriz Barbosa",
+      "cpf": "425.013.689-24",
+      "email": "jnovaes@example.org",
+      "endereco": "Avenida de Novaes, 98, São Luiz, 71614-325 Dias / RJ",
+      "data_cadastro": "2025-11-20"
+    },
+    {
+      "id_cliente": "d31ef098-7be8-481f-b6e9-d1a38927d087",
+      "nome": "Liz Sá",
+      "cpf": "527.983.604-47",
+      "email": "balmeida@example.org",
+      "endereco": "Rua Sales, 30, Conjunto Minas Caixa, 29355792 Caldeira / MG",
+      "data_cadastro": "2025-04-10"
+    },
+    {
+      "id_cliente": "65bf7351-d323-478e-9368-5a8437ec38ca",
+      "nome": "Mathias das Neves",
+      "cpf": "789.546.031-57",
+      "email": "camposkamilly@example.com",
+      "endereco": "Conjunto Luísa Siqueira, 3, Vila Vista Alegre, 56660311 Viana / DF",
+      "data_cadastro": "2025-12-04"
+    },
+    {
+      "id_cliente": "bc912ddf-1114-4cbc-82fb-b683b0cce872",
+      "nome": "Ana Julia Rios",
+      "cpf": "719.438.560-01",
+      "email": "carvalhogustavo@example.com",
+      "endereco": "Viela de Aparecida, 31, Jaqueline, 92737936 Aparecida / RO",
+      "data_cadastro": "2025-05-22"
+    },
+    {
+      "id_cliente": "288d1b01-4355-4339-afc2-26dd2c11d049",
+      "nome": "Juliana Cardoso",
+      "cpf": "417.985.623-91",
+      "email": "stellada-paz@example.org",
+      "endereco": "Passarela de Cardoso, 61, Novo Tupi, 18674-134 Porto das Pedras / RO",
+      "data_cadastro": "2025-06-18"
+    },
+    {
+      "id_cliente": "d39c6cc6-f84c-4061-86f0-149611e356d5",
+      "nome": "Maria Laura Montenegro",
+      "cpf": "314.962.087-22",
+      "email": "ravydas-neves@example.com",
+      "endereco": "Campo Ana Beatriz Duarte, 46, Marajó, 72948-951 Cardoso do Campo / PE",
+      "data_cadastro": "2024-04-27"
+    },
+    {
+      "id_cliente": "67af17a7-7703-4b03-b914-0529d40d6417",
+      "nome": "Yan Ramos",
+      "cpf": "098.436.175-84",
+      "email": "theodoro65@example.org",
+      "endereco": "Largo Pedro Lucas Garcia, 146, Ambrosina, 38948948 Sampaio da Mata / PI",
+      "data_cadastro": "2025-11-13"
+    },
+    {
+      "id_cliente": "64b55de5-ae25-4921-9220-8790b7a2432e",
+      "nome": "Vitória Pinto",
+      "cpf": "149.827.053-05",
+      "email": "lorenzomendonca@example.net",
+      "endereco": "Campo Ana Luiza Monteiro, 95, Vila Trinta E Um De Março, 64546-567 Sales Paulista / PI",
+      "data_cadastro": "2024-12-26"
+    },
+    {
+      "id_cliente": "fe299aa0-4b43-477d-9efe-72331db5e5dc",
+      "nome": "Ágatha da Mota",
+      "cpf": "265.180.947-02",
+      "email": "ana-liviada-cunha@example.net",
+      "endereco": "Morro de Barbosa, 3, Candelaria, 98971528 Cardoso de Marques / DF",
+      "data_cadastro": "2026-02-13"
+    },
+    {
+      "id_cliente": "4c320b58-4cf4-4451-868a-86b660cb1064",
+      "nome": "Ísis Gomes",
+      "cpf": "276.403.189-04",
+      "email": "joao-miguelnascimento@example.net",
+      "endereco": "Trecho de da Rosa, 40, Paulo Vi, 66454-908 Pires / RR",
+      "data_cadastro": "2026-03-02"
+    },
+    {
+      "id_cliente": "90b8b3ac-610a-47d2-9b49-2af4fb617f85",
+      "nome": "Bárbara Sales",
+      "cpf": "490.528.316-70",
+      "email": "valentimcostela@example.com",
+      "endereco": "Praia de Araújo, 468, Conjunto Jardim Filadélfia, 72343-288 Gomes de Minas / RJ",
+      "data_cadastro": "2024-07-29"
+    },
+    {
+      "id_cliente": "807c0820-a5d5-44ed-9341-42c856d46803",
+      "nome": "Dra. Sophie Vargas",
+      "cpf": "280.754.136-44",
+      "email": "hda-cunha@example.com",
+      "endereco": "Residencial Cavalcanti, Gameleira, 99232-859 da Mota / ES",
+      "data_cadastro": "2025-10-10"
+    },
+    {
+      "id_cliente": "1abd1fff-fd4c-4209-b25d-7d91fd721012",
+      "nome": "Olivia Moura",
+      "cpf": "126.450.839-51",
+      "email": "maria-vitoria75@example.com",
+      "endereco": "Alameda Silveira, 71, Conjunto Santa Maria, 08322-089 Gonçalves / PI",
+      "data_cadastro": "2024-10-07"
+    },
+    {
+      "id_cliente": "0f0afeba-1a11-42da-a582-50fcd3aa9d92",
+      "nome": "Lucas Gabriel Jesus",
+      "cpf": "904.123.765-80",
+      "email": "davi-lucasda-paz@example.net",
+      "endereco": "Setor de Machado, 66, Canadá, 55365-369 Fernandes / CE",
+      "data_cadastro": "2024-09-19"
+    },
+    {
+      "id_cliente": "32673b00-f0d7-4e71-aa5a-a481c38954ab",
+      "nome": "Danilo Brito",
+      "cpf": "638.704.295-00",
+      "email": "pfreitas@example.net",
+      "endereco": "Residencial de Caldeira, 14, Buritis, 97554-766 Sousa da Prata / CE",
+      "data_cadastro": "2024-11-09"
+    },
+    {
+      "id_cliente": "e086f0c1-d4c5-4b97-bce9-879ed516e481",
+      "nome": "Gustavo Barros",
+      "cpf": "250.396.187-86",
+      "email": "costelaanthony-gabriel@example.org",
+      "endereco": "Área Monteiro, 8, Custodinha, 49948100 Carvalho / MA",
+      "data_cadastro": "2026-01-26"
+    },
+    {
+      "id_cliente": "28e56d41-cb30-41d0-aa84-d4b69e30d9e2",
+      "nome": "Helena Rezende",
+      "cpf": "374.295.086-00",
+      "email": "ravi-luccapires@example.org",
+      "endereco": "Vila da Rocha, 6, Vila São Paulo, 27907-671 Nascimento / MA",
+      "data_cadastro": "2024-06-05"
+    },
+    {
+      "id_cliente": "463b775c-d1fe-4318-902a-a76242119deb",
+      "nome": "Ana Liz Garcia",
+      "cpf": "715.032.496-70",
+      "email": "idias@example.net",
+      "endereco": "Favela Alves, 95, Heliopolis, 55959-457 Andrade das Flores / RR",
+      "data_cadastro": "2024-08-24"
+    },
+    {
+      "id_cliente": "a1d9703c-5dbe-4905-92ef-7f5e46e5e000",
+      "nome": "Isis Guerra",
+      "cpf": "671.094.258-94",
+      "email": "kamilly75@example.org",
+      "endereco": "Alameda Rios, 295, Itatiaia, 26261159 Araújo Verde / RR",
+      "data_cadastro": "2025-11-06"
+    },
+    {
+      "id_cliente": "68503255-a4ca-41f1-8a7e-d76a781ce6f5",
+      "nome": "Sr. João Vitor Moreira",
+      "cpf": "285.376.490-74",
+      "email": "fonsecacaroline@example.net",
+      "endereco": "Loteamento Nogueira, 7, Leticia, 01461-242 Correia / BA",
+      "data_cadastro": "2025-10-05"
+    },
+    {
+      "id_cliente": "6176c09d-fb5a-47f4-944a-cf53290608c8",
+      "nome": "Luiz Gustavo Ribeiro",
+      "cpf": "832.715.064-26",
+      "email": "wsampaio@example.com",
+      "endereco": "Via de Monteiro, 902, Rio Branco, 65570-256 Duarte da Praia / PE",
+      "data_cadastro": "2025-05-29"
+    },
+    {
+      "id_cliente": "602cc06d-313e-40c5-8ab2-3e29e5110549",
+      "nome": "Clara Dias",
+      "cpf": "461.257.083-90",
+      "email": "cmartins@example.org",
+      "endereco": "Recanto de da Conceição, 492, Esplanada, 30166-499 da Cunha de Goiás / PA",
+      "data_cadastro": "2025-05-10"
+    },
+    {
+      "id_cliente": "642eb829-22fe-4a72-9bf2-295e10d1bcb5",
+      "nome": "Gustavo Cassiano",
+      "cpf": "096.813.547-10",
+      "email": "isadora63@example.net",
+      "endereco": "Travessa Aylla Lopes, 67, Gutierrez, 33683-725 Peixoto / GO",
+      "data_cadastro": "2025-04-04"
+    },
+    {
+      "id_cliente": "34b427b3-2c95-462f-adc0-4e5fad060daf",
+      "nome": "Stella Jesus",
+      "cpf": "265.381.940-60",
+      "email": "maite02@example.org",
+      "endereco": "Aeroporto Melina Porto, 46, Estrela Do Oriente, 10161695 Fernandes / RR",
+      "data_cadastro": "2024-07-07"
+    },
+    {
+      "id_cliente": "eb38b66b-37c6-4567-9e44-0b8f233a83af",
+      "nome": "Léo Cassiano",
+      "cpf": "097.345.261-70",
+      "email": "qcastro@example.org",
+      "endereco": "Rua Luna Sá, 28, Vila Maria, 51803-390 Viana do Amparo / PA",
+      "data_cadastro": "2025-09-22"
+    }
+  ],
+  "vendedores": [
+    {
+      "id_vendedor": "2a982e97-2ab2-471a-9ebb-a85579234dda",
+      "nome": "Cauê Freitas",
+      "email": "cardosocalebe@example.org",
+      "regiao": "RS",
+      "data_contratacao": "2025-04-01"
+    },
+    {
+      "id_vendedor": "f11ec369-4227-499c-b5d2-652cd2d88814",
+      "nome": "João Guilherme Sá",
+      "email": "pietra17@example.net",
+      "regiao": "PB",
+      "data_contratacao": "2025-08-06"
+    },
+    {
+      "id_vendedor": "aa876492-4b23-45e7-9c17-31e98e9e26ab",
+      "nome": "Leonardo Carvalho",
+      "email": "anthonycardoso@example.com",
+      "regiao": "MT",
+      "data_contratacao": "2021-05-14"
+    },
+    {
+      "id_vendedor": "fea60d52-32cb-4d78-9a98-019358ad67de",
+      "nome": "Stephany Montenegro",
+      "email": "bnunes@example.com",
+      "regiao": "BA",
+      "data_contratacao": "2026-01-30"
+    },
+    {
+      "id_vendedor": "21f5f695-24d4-4ca8-905e-fe3e18f613ee",
+      "nome": "Carolina Casa Grande",
+      "email": "laura30@example.com",
+      "regiao": "SC",
+      "data_contratacao": "2024-03-02"
+    },
+    {
+      "id_vendedor": "650603da-c855-495f-a096-c6ae9c687352",
+      "nome": "Noah Abreu",
+      "email": "levisampaio@example.net",
+      "regiao": "RO",
+      "data_contratacao": "2025-06-06"
+    },
+    {
+      "id_vendedor": "3e94e5ca-62da-487a-9457-489dabd1b956",
+      "nome": "Agatha Casa Grande",
+      "email": "portomiguel@example.com",
+      "regiao": "MA",
+      "data_contratacao": "2021-05-05"
+    },
+    {
+      "id_vendedor": "19a214b6-afc7-40de-9782-4d9bc8b90c5c",
+      "nome": "Ana Luiza Costela",
+      "email": "danielda-rosa@example.org",
+      "regiao": "ES",
+      "data_contratacao": "2024-04-05"
+    },
+    {
+      "id_vendedor": "a0647b78-9460-4a5a-8420-0db4d2b79975",
+      "nome": "Sra. Maria Liz Pereira",
+      "email": "lmacedo@example.org",
+      "regiao": "AM",
+      "data_contratacao": "2021-05-16"
+    },
+    {
+      "id_vendedor": "91347352-0cf0-4866-9d5c-0d5f84c83161",
+      "nome": "Matheus Andrade",
+      "email": "camaracecilia@example.com",
+      "regiao": "RN",
+      "data_contratacao": "2022-10-02"
+    },
+    {
+      "id_vendedor": "a5bd8b85-3d7a-43b4-b735-622de569969e",
+      "nome": "Srta. Maria Flor Azevedo",
+      "email": "alice68@example.com",
+      "regiao": "CE",
+      "data_contratacao": "2023-04-10"
+    },
+    {
+      "id_vendedor": "e6e5ecbf-7206-4020-8acb-52e760d9e8f7",
+      "nome": "Melissa Rocha",
+      "email": "rteixeira@example.org",
+      "regiao": "AP",
+      "data_contratacao": "2023-06-03"
+    },
+    {
+      "id_vendedor": "08289a02-f726-4dd9-b1fe-dff08af01b93",
+      "nome": "Lucas Gabriel Aragão",
+      "email": "aragaonoah@example.org",
+      "regiao": "ES",
+      "data_contratacao": "2024-12-20"
+    },
+    {
+      "id_vendedor": "beb1fd7f-1275-4d2a-87fa-e288baa368b7",
+      "nome": "João Pedro Porto",
+      "email": "ramosstella@example.net",
+      "regiao": "AP",
+      "data_contratacao": "2024-12-16"
+    },
+    {
+      "id_vendedor": "e04d98f4-5dff-4d61-bd14-e894c7243065",
+      "nome": "Pietro Cirino",
+      "email": "clarice28@example.org",
+      "regiao": "PI",
+      "data_contratacao": "2024-02-05"
+    },
+    {
+      "id_vendedor": "c9843b17-81c0-4f1c-8111-aadb2961109d",
+      "nome": "Pietro da Rocha",
+      "email": "laurapimenta@example.net",
+      "regiao": "PI",
+      "data_contratacao": "2024-07-16"
+    },
+    {
+      "id_vendedor": "f4f3939e-8a03-48e2-a8d1-bde7c62ce9bb",
+      "nome": "Dr. Guilherme Vieira",
+      "email": "luccafarias@example.net",
+      "regiao": "AC",
+      "data_contratacao": "2025-09-01"
+    },
+    {
+      "id_vendedor": "081431e8-f314-44f0-b195-200a6af57608",
+      "nome": "Breno da Rosa",
+      "email": "camposcaua@example.com",
+      "regiao": "SE",
+      "data_contratacao": "2021-07-21"
+    },
+    {
+      "id_vendedor": "addac3a6-d9cb-4be7-9cb5-5fa424e5d3f9",
+      "nome": "Lorena Cavalcante",
+      "email": "viniciusmoreira@example.com",
+      "regiao": "CE",
+      "data_contratacao": "2025-05-29"
+    },
+    {
+      "id_vendedor": "90398d6a-7304-416d-88b9-56f205520b3f",
+      "nome": "Maria Luiza Cunha",
+      "email": "pintobarbara@example.net",
+      "regiao": "RR",
+      "data_contratacao": "2023-05-19"
+    },
+    {
+      "id_vendedor": "88ba1bf4-97ff-4a9f-8ad7-21c107f6b424",
+      "nome": "Pedro Miguel Novaes",
+      "email": "isaquebarbosa@example.net",
+      "regiao": "PI",
+      "data_contratacao": "2021-09-03"
+    },
+    {
+      "id_vendedor": "4fc4accf-46cb-481d-a49e-e2cefd321ba1",
+      "nome": "Luiz Henrique Martins",
+      "email": "vitor-gabriel63@example.org",
+      "regiao": "GO",
+      "data_contratacao": "2022-10-07"
+    },
+    {
+      "id_vendedor": "0787e3a5-2586-463d-9fe4-306300f16fa2",
+      "nome": "Leandro Carvalho",
+      "email": "arthurmartins@example.com",
+      "regiao": "SE",
+      "data_contratacao": "2022-02-27"
+    },
+    {
+      "id_vendedor": "c5af74d7-36ed-44f4-872b-39275d299cb2",
+      "nome": "Marina Cunha",
+      "email": "mariahmoreira@example.com",
+      "regiao": "PB",
+      "data_contratacao": "2024-02-12"
+    },
+    {
+      "id_vendedor": "b75cb747-0dfd-4a8d-bb58-8328f94cda71",
+      "nome": "Sara Lopes",
+      "email": "cardosocaue@example.net",
+      "regiao": "RN",
+      "data_contratacao": "2024-01-31"
+    },
+    {
+      "id_vendedor": "43b36c31-71a8-42a2-84a2-345509685a48",
+      "nome": "Daniela da Cunha",
+      "email": "luigi57@example.net",
+      "regiao": "SC",
+      "data_contratacao": "2022-03-02"
+    },
+    {
+      "id_vendedor": "043389c6-6f50-4442-b63b-00f11cedbbde",
+      "nome": "Ana Beatriz da Conceição",
+      "email": "renan47@example.com",
+      "regiao": "RN",
+      "data_contratacao": "2023-07-21"
+    },
+    {
+      "id_vendedor": "ec4d8826-7dc7-4f11-8092-e6a851761e4c",
+      "nome": "Natália Correia",
+      "email": "brunada-conceicao@example.net",
+      "regiao": "RJ",
+      "data_contratacao": "2022-07-14"
+    },
+    {
+      "id_vendedor": "dd0e2aef-427e-4676-a1ba-7559f1affa54",
+      "nome": "João Vitor Cunha",
+      "email": "barrosbarbara@example.com",
+      "regiao": "RS",
+      "data_contratacao": "2024-08-22"
+    },
+    {
+      "id_vendedor": "c1fd8e0a-3fe1-4cb9-aeb7-5a136cbfcaca",
+      "nome": "Antony Barros",
+      "email": "hcassiano@example.com",
+      "regiao": "DF",
+      "data_contratacao": "2022-03-28"
+    },
+    {
+      "id_vendedor": "c80f07eb-ef7b-45fe-9488-3a7974004fe3",
+      "nome": "Sr. Lucca Peixoto",
+      "email": "jnogueira@example.org",
+      "regiao": "SC",
+      "data_contratacao": "2023-11-16"
+    },
+    {
+      "id_vendedor": "f491476d-b1c6-4bb3-9e5c-fedb233edebd",
+      "nome": "Maitê Nogueira",
+      "email": "vrios@example.com",
+      "regiao": "MA",
+      "data_contratacao": "2021-12-31"
+    },
+    {
+      "id_vendedor": "29c4bd0b-a90b-40ec-8123-6cbc595c3845",
+      "nome": "Kevin Sampaio",
+      "email": "aylla37@example.net",
+      "regiao": "RR",
+      "data_contratacao": "2023-03-08"
+    },
+    {
+      "id_vendedor": "f192c97b-9244-414f-8aff-2ef3a7efbcc3",
+      "nome": "Stella Carvalho",
+      "email": "correiamanuela@example.com",
+      "regiao": "RR",
+      "data_contratacao": "2025-12-27"
+    },
+    {
+      "id_vendedor": "e891af3b-97db-470d-b798-0eee1f462bae",
+      "nome": "Pietra Viana",
+      "email": "brayan41@example.org",
+      "regiao": "TO",
+      "data_contratacao": "2023-04-25"
+    },
+    {
+      "id_vendedor": "69625a52-36db-45df-9804-70fcb89da7d6",
+      "nome": "Francisco Barbosa",
+      "email": "estervargas@example.org",
+      "regiao": "GO",
+      "data_contratacao": "2023-07-23"
+    },
+    {
+      "id_vendedor": "d0899963-aaed-4ce6-acb8-403ad8b5d9c7",
+      "nome": "Luan Marques",
+      "email": "diego52@example.com",
+      "regiao": "MT",
+      "data_contratacao": "2021-09-02"
+    },
+    {
+      "id_vendedor": "d37adadd-17ad-4852-916d-f0f715c669d4",
+      "nome": "Luiz Felipe Fonseca",
+      "email": "mfogaca@example.com",
+      "regiao": "RJ",
+      "data_contratacao": "2024-08-13"
+    },
+    {
+      "id_vendedor": "e1ad3e0c-6aaf-49ed-bb6f-7335c8e925e0",
+      "nome": "Srta. Maria Helena Borges",
+      "email": "rodriguestheo@example.org",
+      "regiao": "PB",
+      "data_contratacao": "2023-03-20"
+    },
+    {
+      "id_vendedor": "4227c2b5-5609-405b-8bd0-06f94ec5eb9e",
+      "nome": "Eduardo Cavalcanti",
+      "email": "otto18@example.org",
+      "regiao": "MG",
+      "data_contratacao": "2022-02-26"
+    },
+    {
+      "id_vendedor": "730cc482-8da9-40de-a474-ba143926f398",
+      "nome": "Eduarda Cavalcanti",
+      "email": "qcamargo@example.org",
+      "regiao": "MG",
+      "data_contratacao": "2021-11-14"
+    },
+    {
+      "id_vendedor": "00970b26-8857-4c23-a638-5e1ca637161c",
+      "nome": "Luiz Felipe Cunha",
+      "email": "juliana66@example.net",
+      "regiao": "BA",
+      "data_contratacao": "2021-03-31"
+    },
+    {
+      "id_vendedor": "6ae2ce61-a09e-4b13-9fba-eb5309608326",
+      "nome": "Lucca Vasconcelos",
+      "email": "uda-luz@example.org",
+      "regiao": "BA",
+      "data_contratacao": "2024-01-08"
+    },
+    {
+      "id_vendedor": "0dab5802-b7f9-435b-9b51-55b878497fce",
+      "nome": "Dra. Maria Cecília Dias",
+      "email": "joana05@example.com",
+      "regiao": "BA",
+      "data_contratacao": "2023-12-17"
+    },
+    {
+      "id_vendedor": "0e8d321a-ae6d-48f2-afbd-0349fa3978ed",
+      "nome": "Isadora Aragão",
+      "email": "andradeluiz-miguel@example.net",
+      "regiao": "SC",
+      "data_contratacao": "2023-04-26"
+    },
+    {
+      "id_vendedor": "540842e3-3afd-4d8b-a601-05447bca66ef",
+      "nome": "Ana Júlia Macedo",
+      "email": "ana-laura91@example.org",
+      "regiao": "PE",
+      "data_contratacao": "2023-12-10"
+    },
+    {
+      "id_vendedor": "38eff778-62f1-4581-bf59-58144b155ed1",
+      "nome": "Gustavo Henrique Peixoto",
+      "email": "larissa03@example.net",
+      "regiao": "SP",
+      "data_contratacao": "2025-10-22"
+    },
+    {
+      "id_vendedor": "3ae5ca11-3efc-4cce-bbad-0ffa01bc7d78",
+      "nome": "Ayla Abreu",
+      "email": "heloisa76@example.com",
+      "regiao": "AM",
+      "data_contratacao": "2024-12-20"
+    },
+    {
+      "id_vendedor": "90eb3bd1-de83-4aba-9859-a1e882a1c835",
+      "nome": "Dr. Caio da Paz",
+      "email": "umoura@example.org",
+      "regiao": "MS",
+      "data_contratacao": "2025-03-27"
+    },
+    {
+      "id_vendedor": "81d3a50f-4c58-4d15-a5b2-47698d00b393",
+      "nome": "Maysa Andrade",
+      "email": "henriquebrito@example.net",
+      "regiao": "AC",
+      "data_contratacao": "2022-05-28"
+    },
+    {
+      "id_vendedor": "80597ad5-6782-4f07-aec0-c0c9276b7409",
+      "nome": "Sr. Danilo Jesus",
+      "email": "gcampos@example.com",
+      "regiao": "PA",
+      "data_contratacao": "2023-05-19"
+    },
+    {
+      "id_vendedor": "991b86ec-5d79-463c-8200-569cf238737e",
+      "nome": "Matheus Cassiano",
+      "email": "agathateixeira@example.com",
+      "regiao": "MA",
+      "data_contratacao": "2021-07-16"
+    },
+    {
+      "id_vendedor": "f4565730-ad67-4bd4-a5de-1ec51987b557",
+      "nome": "Gustavo Henrique Vasconcelos",
+      "email": "camila26@example.com",
+      "regiao": "PI",
+      "data_contratacao": "2021-06-07"
+    },
+    {
+      "id_vendedor": "25dca2bf-1787-4161-ae1e-4901d01b83b4",
+      "nome": "Breno Rocha",
+      "email": "rafaela07@example.org",
+      "regiao": "SP",
+      "data_contratacao": "2025-05-31"
+    },
+    {
+      "id_vendedor": "8d670457-7114-499c-bcf3-589b2f1381c1",
+      "nome": "Emanuelly Ribeiro",
+      "email": "xgoncalves@example.net",
+      "regiao": "DF",
+      "data_contratacao": "2021-12-22"
+    },
+    {
+      "id_vendedor": "bc382bf4-d212-41d8-8ae5-b325550f6cbe",
+      "nome": "Dr. Bernardo Marques",
+      "email": "igorda-conceicao@example.com",
+      "regiao": "RS",
+      "data_contratacao": "2023-08-12"
+    },
+    {
+      "id_vendedor": "58c4566d-967a-4ee4-abf6-563f724ebd25",
+      "nome": "Rael Santos",
+      "email": "clarafogaca@example.org",
+      "regiao": "SP",
+      "data_contratacao": "2025-07-31"
+    },
+    {
+      "id_vendedor": "9c2efe1e-5256-4493-8d8d-47e74d58d7bf",
+      "nome": "Maria Julia Campos",
+      "email": "zpacheco@example.net",
+      "regiao": "PB",
+      "data_contratacao": "2022-09-28"
+    },
+    {
+      "id_vendedor": "e7355bd6-2e89-490d-aef7-6c2b77fa8a84",
+      "nome": "Kaique Mendonça",
+      "email": "emilly67@example.org",
+      "regiao": "MG",
+      "data_contratacao": "2022-10-19"
+    },
+    {
+      "id_vendedor": "6ec448db-f4c7-4482-8397-a0ea397b6a91",
+      "nome": "Sophia Albuquerque",
+      "email": "hcorreia@example.net",
+      "regiao": "CE",
+      "data_contratacao": "2024-11-30"
+    },
+    {
+      "id_vendedor": "19923763-0112-4d9e-8438-4915224d713c",
+      "nome": "Breno Caldeira",
+      "email": "nina65@example.net",
+      "regiao": "RS",
+      "data_contratacao": "2021-05-22"
+    },
+    {
+      "id_vendedor": "c3c9c087-3911-4139-b322-219b5c33baf5",
+      "nome": "Melissa Viana",
+      "email": "salves@example.org",
+      "regiao": "SE",
+      "data_contratacao": "2022-07-11"
+    },
+    {
+      "id_vendedor": "6bc604fe-f6cc-484a-9abf-ba1efb6d097b",
+      "nome": "Marcelo Gomes",
+      "email": "maria-luiza31@example.org",
+      "regiao": "CE",
+      "data_contratacao": "2026-01-16"
+    },
+    {
+      "id_vendedor": "18242329-9829-4606-b8e7-87c025246eee",
+      "nome": "Dr. Henrique da Paz",
+      "email": "dmoreira@example.net",
+      "regiao": "TO",
+      "data_contratacao": "2023-11-12"
+    },
+    {
+      "id_vendedor": "62b77cbf-d6d4-4356-b5e0-14dd53a23a90",
+      "nome": "Calebe Farias",
+      "email": "lucasnovaes@example.net",
+      "regiao": "BA",
+      "data_contratacao": "2025-10-16"
+    },
+    {
+      "id_vendedor": "c2b595ce-cf37-462e-9978-4666534ac11f",
+      "nome": "Ravy Almeida",
+      "email": "davi38@example.com",
+      "regiao": "MG",
+      "data_contratacao": "2022-03-28"
+    },
+    {
+      "id_vendedor": "33fd358d-0c23-4542-a06a-09a7a4bbd8a2",
+      "nome": "Heloisa Martins",
+      "email": "maria-lizlopes@example.net",
+      "regiao": "RR",
+      "data_contratacao": "2024-12-11"
+    },
+    {
+      "id_vendedor": "15405dc3-bf31-4a1d-b94e-9486ef77b49d",
+      "nome": "Ana Beatriz Costa",
+      "email": "fonsecabruno@example.com",
+      "regiao": "RR",
+      "data_contratacao": "2022-12-15"
+    },
+    {
+      "id_vendedor": "f7f94721-6649-4825-8da9-656621cc5e81",
+      "nome": "Davi Luiz Abreu",
+      "email": "otaviovargas@example.org",
+      "regiao": "PR",
+      "data_contratacao": "2022-02-18"
+    },
+    {
+      "id_vendedor": "074b6166-22ae-4495-a473-920d3160ded0",
+      "nome": "Isabella Camargo",
+      "email": "brayan20@example.org",
+      "regiao": "AM",
+      "data_contratacao": "2024-06-01"
+    },
+    {
+      "id_vendedor": "f35b7729-f65c-47b4-bed0-533f74c5dbcc",
+      "nome": "Sr. Matteo da Costa",
+      "email": "caldeiraana-laura@example.net",
+      "regiao": "GO",
+      "data_contratacao": "2023-01-23"
+    },
+    {
+      "id_vendedor": "61a1e0ff-0df8-4222-9d79-f210b7313126",
+      "nome": "Melissa Campos",
+      "email": "ana-beatriz59@example.net",
+      "regiao": "AM",
+      "data_contratacao": "2023-09-24"
+    },
+    {
+      "id_vendedor": "43956b4d-45c3-447c-8f31-a43fef1ab616",
+      "nome": "Levi da Mata",
+      "email": "da-costaalice@example.org",
+      "regiao": "PE",
+      "data_contratacao": "2023-12-23"
+    },
+    {
+      "id_vendedor": "22ed6665-20e7-413f-87f0-18959655d1f2",
+      "nome": "Vitor Hugo Leão",
+      "email": "vgomes@example.net",
+      "regiao": "SC",
+      "data_contratacao": "2024-04-12"
+    },
+    {
+      "id_vendedor": "3ba0505f-9136-45f7-a59b-8d9d97a58967",
+      "nome": "Sra. Maria Sophia Borges",
+      "email": "brenda86@example.org",
+      "regiao": "GO",
+      "data_contratacao": "2025-06-29"
+    },
+    {
+      "id_vendedor": "83718f47-0054-407d-bfaa-23394234d86c",
+      "nome": "Alice Vargas",
+      "email": "arthur-gabriel16@example.net",
+      "regiao": "AM",
+      "data_contratacao": "2023-06-14"
+    },
+    {
+      "id_vendedor": "07426d2a-b0c7-4266-9948-6457cc16870d",
+      "nome": "Enzo Andrade",
+      "email": "mendesliam@example.com",
+      "regiao": "PE",
+      "data_contratacao": "2024-01-12"
+    },
+    {
+      "id_vendedor": "7786e418-dc4c-4600-9c0c-72dd63125d3e",
+      "nome": "Yago Sales",
+      "email": "fdas-neves@example.net",
+      "regiao": "AP",
+      "data_contratacao": "2025-12-09"
+    },
+    {
+      "id_vendedor": "083358dc-6705-4156-ab19-ffc90ec57de2",
+      "nome": "Bryan Gomes",
+      "email": "martinsana-luiza@example.net",
+      "regiao": "TO",
+      "data_contratacao": "2022-06-15"
+    },
+    {
+      "id_vendedor": "01288f5f-3d92-4638-9809-200fb2d12eaf",
+      "nome": "Asafe Brito",
+      "email": "lfogaca@example.net",
+      "regiao": "PB",
+      "data_contratacao": "2022-07-11"
+    },
+    {
+      "id_vendedor": "6f3f7881-4ced-4326-bec1-5952f43cd6fe",
+      "nome": "Ana Laura Pereira",
+      "email": "lorena72@example.com",
+      "regiao": "SC",
+      "data_contratacao": "2021-06-19"
+    },
+    {
+      "id_vendedor": "151e5a69-dcce-43f4-834d-87104027e062",
+      "nome": "Melina Gonçalves",
+      "email": "brendarios@example.net",
+      "regiao": "AM",
+      "data_contratacao": "2023-10-09"
+    },
+    {
+      "id_vendedor": "a17db20b-c816-4cee-8b52-62b507f0334f",
+      "nome": "Antônio Fogaça",
+      "email": "vitoria76@example.org",
+      "regiao": "RN",
+      "data_contratacao": "2024-06-23"
+    },
+    {
+      "id_vendedor": "f787fe04-2237-4be3-99f0-f718dd99efc9",
+      "nome": "Sra. Olívia Ramos",
+      "email": "theofarias@example.org",
+      "regiao": "RS",
+      "data_contratacao": "2021-10-02"
+    },
+    {
+      "id_vendedor": "8e72e9bf-44b1-4dd8-806c-1042734d6b45",
+      "nome": "Clarice Cunha",
+      "email": "caua68@example.org",
+      "regiao": "RO",
+      "data_contratacao": "2021-04-16"
+    },
+    {
+      "id_vendedor": "7121624c-348c-41a8-ae5b-cf6da3ac6297",
+      "nome": "Joaquim Melo",
+      "email": "lbarros@example.com",
+      "regiao": "MG",
+      "data_contratacao": "2022-09-18"
+    },
+    {
+      "id_vendedor": "11c85014-9c1b-43ab-aa7a-86ca5bbde532",
+      "nome": "Ana Liz Nunes",
+      "email": "lizcassiano@example.com",
+      "regiao": "RS",
+      "data_contratacao": "2021-10-20"
+    },
+    {
+      "id_vendedor": "2eb8f515-5a59-4a79-988e-78cadfcd6511",
+      "nome": "Cauã Aragão",
+      "email": "nnovaes@example.org",
+      "regiao": "PB",
+      "data_contratacao": "2025-09-09"
+    },
+    {
+      "id_vendedor": "f3d09aa3-eaab-4eae-a0c2-c6b683062bf4",
+      "nome": "Dr. Bryan Lopes",
+      "email": "sda-mata@example.org",
+      "regiao": "RN",
+      "data_contratacao": "2024-03-30"
+    },
+    {
+      "id_vendedor": "37e9ffaf-f38b-400c-a243-1432e909fc84",
+      "nome": "Marcos Vinicius Teixeira",
+      "email": "murilo05@example.com",
+      "regiao": "SP",
+      "data_contratacao": "2021-10-21"
+    },
+    {
+      "id_vendedor": "d8f675a9-bea6-4f7e-ac4e-5758fbcf29db",
+      "nome": "Kevin da Paz",
+      "email": "oda-mota@example.com",
+      "regiao": "AP",
+      "data_contratacao": "2023-03-16"
+    },
+    {
+      "id_vendedor": "112f6a46-76c5-4a98-b32e-b70d3d665a32",
+      "nome": "Eloá Porto",
+      "email": "brendacorreia@example.com",
+      "regiao": "RS",
+      "data_contratacao": "2024-02-02"
+    },
+    {
+      "id_vendedor": "20b33427-9527-42b3-8bf8-780c39c29a2a",
+      "nome": "Sra. Sara Moraes",
+      "email": "isaquevargas@example.net",
+      "regiao": "MT",
+      "data_contratacao": "2026-02-01"
+    },
+    {
+      "id_vendedor": "0b8795b2-3043-48ed-a2ef-2755c7f6822c",
+      "nome": "Davi Miguel Lopes",
+      "email": "jcassiano@example.com",
+      "regiao": "AL",
+      "data_contratacao": "2022-06-12"
+    },
+    {
+      "id_vendedor": "1f7262ae-5a95-4647-9727-01a9200a762a",
+      "nome": "Maria Fernanda Melo",
+      "email": "da-cunhamaria-sophia@example.com",
+      "regiao": "ES",
+      "data_contratacao": "2022-06-18"
+    },
+    {
+      "id_vendedor": "6305a079-5781-4e7b-9aa6-9ccc7da4eb73",
+      "nome": "Aylla Guerra",
+      "email": "lcirino@example.net",
+      "regiao": "RO",
+      "data_contratacao": "2024-10-04"
+    },
+    {
+      "id_vendedor": "12b76503-9f8b-4047-a374-43ceef72f9fb",
+      "nome": "Calebe Alves",
+      "email": "maria-laura70@example.net",
+      "regiao": "AM",
+      "data_contratacao": "2023-03-22"
+    },
+    {
+      "id_vendedor": "355e17d3-138b-4f6c-9bbf-5f7d68a292fa",
+      "nome": "Caleb Pinto",
+      "email": "ravi-lucca75@example.com",
+      "regiao": "PI",
+      "data_contratacao": "2022-12-31"
+    },
+    {
+      "id_vendedor": "b9ebf369-ae83-4eda-b73a-424c000400d6",
+      "nome": "Paulo Fogaça",
+      "email": "dom50@example.com",
+      "regiao": "RJ",
+      "data_contratacao": "2023-09-28"
+    },
+    {
+      "id_vendedor": "7153959e-8b92-43b7-9eb7-ab5bb57485fb",
+      "nome": "Sabrina Melo",
+      "email": "eduardamachado@example.com",
+      "regiao": "SC",
+      "data_contratacao": "2026-01-04"
+    },
+    {
+      "id_vendedor": "51c1526c-79f6-4e5c-8995-ebbe37e6a49e",
+      "nome": "Amanda Andrade",
+      "email": "kaique33@example.com",
+      "regiao": "AC",
+      "data_contratacao": "2021-08-24"
+    },
+    {
+      "id_vendedor": "3c2e2cd4-0f90-4a17-87ab-6d6391d55022",
+      "nome": "Stella Martins",
+      "email": "marinada-mota@example.com",
+      "regiao": "AM",
+      "data_contratacao": "2025-11-10"
+    },
+    {
+      "id_vendedor": "b17bb2fb-a13e-4834-b427-df56d734d553",
+      "nome": "Sr. Ravi Lucca da Rosa",
+      "email": "gda-conceicao@example.com",
+      "regiao": "DF",
+      "data_contratacao": "2023-04-19"
+    },
+    {
+      "id_vendedor": "676cabf4-b5b3-4625-8297-cda8f413c876",
+      "nome": "Sra. Nicole Ribeiro",
+      "email": "mmendes@example.net",
+      "regiao": "MA",
+      "data_contratacao": "2023-07-05"
+    },
+    {
+      "id_vendedor": "f255204f-5ed5-493d-8da1-73d278e54839",
+      "nome": "Cauê Silva",
+      "email": "valentim70@example.net",
+      "regiao": "AM",
+      "data_contratacao": "2022-06-16"
+    },
+    {
+      "id_vendedor": "acc8d94b-ab6b-42bb-b99d-900970fa3f73",
+      "nome": "Sr. Marcos Vinicius da Cunha",
+      "email": "da-cunhaliam@example.com",
+      "regiao": "MS",
+      "data_contratacao": "2022-01-16"
+    },
+    {
+      "id_vendedor": "53618beb-e93b-456a-9d89-0064a63e6ce7",
+      "nome": "Matheus Rezende",
+      "email": "alana13@example.net",
+      "regiao": "AP",
+      "data_contratacao": "2022-11-18"
+    },
+    {
+      "id_vendedor": "287ccd37-dba5-409a-901c-acdc907b78a7",
+      "nome": "Otto Fogaça",
+      "email": "umelo@example.net",
+      "regiao": "BA",
+      "data_contratacao": "2024-07-17"
+    },
+    {
+      "id_vendedor": "1532231d-8013-4665-9c6a-61df38daf572",
+      "nome": "Kamilly da Mata",
+      "email": "maite50@example.com",
+      "regiao": "MT",
+      "data_contratacao": "2024-09-18"
+    },
+    {
+      "id_vendedor": "f754178a-3b8a-4e22-954f-6a086f53ac2f",
+      "nome": "Manuela Ferreira",
+      "email": "talmeida@example.org",
+      "regiao": "SE",
+      "data_contratacao": "2025-04-28"
+    },
+    {
+      "id_vendedor": "57cc5605-9504-4ebe-a1f8-dba29ed3b610",
+      "nome": "Srta. Rebeca Rodrigues",
+      "email": "pimentaayla@example.com",
+      "regiao": "RJ",
+      "data_contratacao": "2022-06-28"
+    },
+    {
+      "id_vendedor": "4363cea0-3fa5-4a7a-88bd-f26a5cf7e38c",
+      "nome": "Isabella Cavalcante",
+      "email": "matheusdias@example.net",
+      "regiao": "AM",
+      "data_contratacao": "2024-03-28"
+    },
+    {
+      "id_vendedor": "ba88c073-f3c1-436b-82de-f890d4181d71",
+      "nome": "Esther Andrade",
+      "email": "qcastro@example.org",
+      "regiao": "RS",
+      "data_contratacao": "2022-10-28"
+    },
+    {
+      "id_vendedor": "cd5a4824-fc38-4bc6-b061-6042e83d449c",
+      "nome": "Joana Nogueira",
+      "email": "emanuellada-luz@example.org",
+      "regiao": "AL",
+      "data_contratacao": "2022-02-05"
+    },
+    {
+      "id_vendedor": "a4b6df13-0d29-4466-8d3c-4e3dd145b2bf",
+      "nome": "Nathan Campos",
+      "email": "qazevedo@example.com",
+      "regiao": "RS",
+      "data_contratacao": "2023-03-26"
+    },
+    {
+      "id_vendedor": "280ac3f5-252c-44e5-a454-d6ff936ad937",
+      "nome": "Lívia Guerra",
+      "email": "aragaoraul@example.org",
+      "regiao": "RJ",
+      "data_contratacao": "2026-02-12"
+    },
+    {
+      "id_vendedor": "70d57a99-4abd-46a3-88d3-982f772b3545",
+      "nome": "Yan Carvalho",
+      "email": "isaac98@example.org",
+      "regiao": "MA",
+      "data_contratacao": "2023-04-10"
+    },
+    {
+      "id_vendedor": "1ed65fe9-c844-4232-9e41-292ef71e557c",
+      "nome": "Ana Cecília Silva",
+      "email": "luiz-otavio45@example.net",
+      "regiao": "RJ",
+      "data_contratacao": "2023-04-24"
+    },
+    {
+      "id_vendedor": "93ef3097-5e0c-46ae-b0d7-64090da846a2",
+      "nome": "Maria Laura da Rosa",
+      "email": "maria-helenaandrade@example.com",
+      "regiao": "DF",
+      "data_contratacao": "2021-07-23"
+    },
+    {
+      "id_vendedor": "7dae5af7-7f88-410e-b2cd-80efbc509969",
+      "nome": "Eduarda Pacheco",
+      "email": "jose-pedro02@example.org",
+      "regiao": "SE",
+      "data_contratacao": "2022-01-09"
+    },
+    {
+      "id_vendedor": "5d532231-e5ec-4a5a-bc65-fabe367b1595",
+      "nome": "Eduarda Cardoso",
+      "email": "bporto@example.net",
+      "regiao": "TO",
+      "data_contratacao": "2025-05-25"
+    },
+    {
+      "id_vendedor": "1091e5cc-cadc-4880-bde9-8429623306ec",
+      "nome": "Arthur Miguel Farias",
+      "email": "peixotodanilo@example.org",
+      "regiao": "RR",
+      "data_contratacao": "2025-06-26"
+    },
+    {
+      "id_vendedor": "86ef6232-f5cf-45b1-b64f-5b8538d6663e",
+      "nome": "Marcelo Teixeira",
+      "email": "joao-miguelda-mota@example.org",
+      "regiao": "RN",
+      "data_contratacao": "2025-02-02"
+    }
+  ]
+}

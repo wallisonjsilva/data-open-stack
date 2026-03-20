@@ -1,0 +1,15 @@
+FROM python:3.12-slim
+
+# Instala dependências do sistema necessárias para o adaptador
+RUN apt-get update && apt-get install -y \
+    git \
+    && rm -rf /var/lib/apt/lists/*
+
+# Instala o dbt-trino na versão que você deseja
+RUN pip install --no-cache-dir dbt-trino
+
+# Define o diretório de trabalho
+WORKDIR /usr/app
+
+# Comando padrão para manter o container vivo (como no seu compose)
+CMD ["sleep", "infinity"]
