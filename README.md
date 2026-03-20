@@ -12,7 +12,7 @@ Demonstrar a construção de um pipeline de dados **end-to-end** que:
 - Gera agregações analíticas (Gold)
 - Expõe insights via dashboard interativo em **Streamlit**
 - Observação importante esse código é rascunho e essa versão foi gerada em algumas horas, sempre vale lembrar que secrets, password devem ser geridas localmente por variáveis de ambiente
-e em ambiente cloud e algum gerenciador de secrets criptografado.
+e em ambiente cloud com um gerenciador de secrets criptografado.
 
 ---
 
